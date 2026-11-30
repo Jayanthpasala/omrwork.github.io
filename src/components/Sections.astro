@@ -1,0 +1,26 @@
+---
+// Renders a page's sections and FAQ from its content file (src/content/pages/*.yaml).
+import type { CollectionEntry } from 'astro:content';
+interface Props { page: CollectionEntry<'pages'>['data'] }
+const { page } = Astro.props;
+---
+{page.sections.map((s) => (
+  <section class:list={['block', s.tone]} id={s.id}>
+    {s.kicker && <span class="kicker">{s.kicker}</span>}
+    <h2>{s.title}</h2>
+    {s.body && s.body.split('\n\n').map((para) => <p>{para}</p>)}
+    {s.bullets && <ul class="ticks">{s.bullets.map((b) => <li>{b}</li>)}</ul>}
+    {s.link && <a class="more" href={s.link.href}>{s.link.text} →</a>}
+  </section>
+))}
+{page.faq.length > 0 && (
+  <section class="block" id="faq">
+    <span class="kicker">FAQ</span>
+    <h2>Good questions.</h2>
+    <div class="faq">
+      {page.faq.map((f) => (
+        <details><summary>{f.q}</summary><p>{f.a}</p></details>
+      ))}
+    </div>
+  </section>
+)}

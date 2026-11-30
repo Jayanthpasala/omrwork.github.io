@@ -1,0 +1,27 @@
+---
+import Logo from './Logo.astro';
+import { nav, site } from '../data/site';
+const here = Astro.url.pathname.replace(/\.html$/, '');
+---
+<a class="skip" href="#content">Skip to content</a>
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Truth home, by FreeLabs Studio">
+      <Logo />
+      <span class="brand-text"><span class="wordmark">truth<b>.</b></span><span class="by">by <b>FreeLabs</b> <i>Studio</i></span></span>
+    </a>
+    <div class="nav-links">
+      {nav.map((n) => <a class="link" href={n.href} aria-current={here.startsWith(n.href) ? 'page' : undefined}>{n.label}</a>)}
+      <a class="chip-play" href="/#get"><span class="dot"></span><span class="long">Get the app</span><span class="short">Get it</span></a>
+      <details class="menu">
+        <summary aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></summary>
+        <div class="menu-panel">
+          <a href="/">Home</a>
+          {nav.map((n) => <a href={n.href}>{n.label}</a>)}
+          <a href={site.playUrl} target="_blank" rel="noopener">Google Play</a>
+          <a href={site.appStoreUrl} target="_blank" rel="noopener">App Store</a>
+        </div>
+      </details>
+    </div>
+  </div>
+</nav>

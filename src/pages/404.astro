@@ -1,0 +1,9 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+---
+<Base title="Page not found" description="This page doesn't exist." noindex>
+  <Hero kicker="404" title="Page not found." lede="The page may have moved. Try the home page or the help center." small>
+    <p><a class="chip-play" href="/"><span class="dot"></span>Go home</a> &nbsp; <a class="chip-play" href="/help"><span class="dot"></span>Help center</a></p>
+  </Hero>
+</Base>

@@ -1,0 +1,27 @@
+---
+// Every other page in src/content/pages (move, eat, together, plus, about, contact): /move, /eat ...
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import Sections from '../components/Sections.astro';
+import StoreButtons from '../components/StoreButtons.astro';
+
+export async function getStaticPaths() {
+  const pages = await getCollection('pages', (p) => p.id !== 'home');
+  return pages.map((p) => ({ params: { page: p.id }, props: { page: p.data } }));
+}
+const { page } = Astro.props;
+---
+<Base title={page.title} description={page.description}>
+  <Hero kicker={page.hero.kicker} title={page.hero.title} lede={page.hero.lede} small />
+  <main id="content" class="wrap sections">
+    <Sections page={page} />
+    {page.cta && (
+      <section class="block volt">
+        <h2>{page.cta.title}</h2>
+        <p>{page.cta.body}</p>
+        <StoreButtons tone="light" />
+      </section>
+    )}
+  </main>
+</Base>

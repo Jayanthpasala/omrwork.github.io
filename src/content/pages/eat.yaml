@@ -1,0 +1,34 @@
+title: Eat
+description: "Scan packed food with Truth for a clear verdict and every ingredient explained, log meals by breakfast, lunch, snacks and dinner, estimate a meal from a description, and cook with what you have."
+hero:
+  kicker: Eat
+  title: "Know what you eat."
+  lede: "Scan a pack, log a meal or just describe it. Truth keeps it simple and honest."
+sections:
+  - id: scan
+    kicker: Scan
+    title: "Scan any pack. Get a clear verdict."
+    body: "Point the camera at a barcode. Truth shows a clear verdict with sugar, oils and additives flagged, and explains every ingredient in plain words, with allergens highlighted."
+    link: { text: "How verdicts work", href: "/help/how-verdicts-work" }
+  - id: log
+    kicker: Food log
+    title: "Your day, meal by meal."
+    body: "Everything you eat goes into one log: breakfast, lunch, snacks and dinner, each with its time. Log a scan, search dishes, or describe what you ate and Truth estimates it."
+    bullets:
+      - "Breakfast, lunch, snacks and dinner"
+      - "Search dishes or scan a pack"
+      - "Describe a meal, get an estimate"
+      - "Water, one tap a glass"
+    tone: dark
+  - id: cook
+    kicker: Cook
+    title: "Cook with what you have."
+    body: "Type what's in your kitchen and get a recipe with steps and calories per serving. Save the ones you like and add them to your day in one tap."
+  - id: missing
+    kicker: Open Food Facts
+    title: "Missing product? Add it."
+    body: "Packed food data comes from Open Food Facts, an open database anyone can improve. If a product is missing, add it with a few photos from inside Truth, and it helps everyone."
+    link: { text: "Adding a missing product", href: "/help/add-a-missing-product" }
+cta:
+  title: "See what's really inside."
+  body: "Free on Google Play and the App Store."

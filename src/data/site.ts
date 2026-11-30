@@ -1,0 +1,33 @@
+// Facts used across the site: change them here once.
+export const site = {
+  name: 'Truth',
+  url: 'https://truth.freefinance.site',
+  studio: 'FreeLabs Studio',
+  operator: 'PASALA JAYANTH',
+  place: 'Chennai, India',
+  email: 'omrwork41@gmail.com',
+  playUrl: 'https://play.google.com/store/apps/details?id=com.foodscanrate.app',
+  appStoreUrl: 'https://apps.apple.com/app/id6833518323',
+  offUrl: 'https://world.openfoodfacts.org',
+};
+
+/** Main menu, in order. */
+export const nav = [
+  { href: '/move', label: 'Move' },
+  { href: '/eat', label: 'Eat' },
+  { href: '/together', label: 'Together' },
+  { href: '/plus', label: 'Plus' },
+  { href: '/help', label: 'Help' },
+];
+
+/** Help center sections, in the order they are shown. Each help article names one of these ids. */
+export const helpCategories = [
+  { id: 'start', label: 'Getting started' },
+  { id: 'move', label: 'Tracking and GPS' },
+  { id: 'routes', label: 'Routes' },
+  { id: 'food', label: 'Food and scanning' },
+  { id: 'together', label: 'Friends and group walks' },
+  { id: 'account', label: 'Account and sign-in' },
+  { id: 'plus', label: 'Plus and billing' },
+  { id: 'privacy', label: 'Privacy and data' },
+] as const;

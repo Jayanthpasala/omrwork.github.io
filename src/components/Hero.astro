@@ -1,0 +1,14 @@
+---
+import StoreButtons from './StoreButtons.astro';
+interface Props { kicker: string; title: string; lede: string; small?: boolean; stores?: boolean }
+const { kicker, title, lede, small = false, stores = false } = Astro.props;
+---
+<header class:list={['hero', { small }]}>
+  <div class="wrap">
+    <span class="stamp"><span class="dot"></span>{kicker}</span>
+    <h1>{title}</h1>
+    <p class="lede">{lede}</p>
+    {stores && <StoreButtons tone="dark" />}
+    <slot />
+  </div>
+</header>

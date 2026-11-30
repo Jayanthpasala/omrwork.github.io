@@ -1,0 +1,23 @@
+title: Contact
+description: "Contact Truth by email: support, data deletion, privacy questions and Open Food Facts corrections. Replies within 7 days."
+hero:
+  kicker: By FreeLabs Studio
+  title: "Contact"
+  lede: "Email is the way to reach us. Replies come within 7 days."
+sections:
+  - id: details
+    title: "Contact details"
+    bullets:
+      - "Email: omrwork41@gmail.com"
+      - "Developer: FreeLabs Studio (operated by PASALA JAYANTH)"
+      - "Location: Chennai, Tamil Nadu, India"
+      - "Reply time: within 7 days"
+    link: { text: "Write an email", href: "mailto:omrwork41@gmail.com" }
+  - id: topics
+    title: "What to write about"
+    bullets:
+      - "Help with the Truth app"
+      - "Data deletion requests"
+      - "Privacy questions"
+      - "Open Food Facts data corrections"
+    link: { text: "Try the help center first", href: "/help" }

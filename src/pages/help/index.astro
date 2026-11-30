@@ -1,0 +1,48 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Hero from '../../components/Hero.astro';
+import { helpCategories, site } from '../../data/site';
+
+const articles = (await getCollection('help')).sort((a, b) => a.data.order - b.data.order || a.data.title.localeCompare(b.data.title));
+const groups = helpCategories.map((c) => ({ ...c, items: articles.filter((a) => a.data.category === c.id) })).filter((g) => g.items.length);
+---
+<Base title="Help" description="Help with Truth: tracking, routes, food scanning, friends, your account, Plus and your data.">
+  <Hero kicker="Help center" title="How can we help?" lede="Short answers for everything in Truth. Can't find it? Write to us." small>
+    <input class="help-search" id="q" type="search" placeholder="Search help, e.g. GPS, cancel Plus, new phone" aria-label="Search help">
+  </Hero>
+  <main id="content" class="wrap">
+    <div class="help-grid" id="groups">
+      {groups.map((g) => (
+        <section class="help-cat" data-cat>
+          <h2>{g.label}</h2>
+          <ul>{g.items.map((a) => <li data-text={`${a.data.title} ${a.data.description}`.toLowerCase()}><a href={`/help/${a.id}`}>{a.data.title}</a></li>)}</ul>
+        </section>
+      ))}
+    </div>
+    <p class="no-results" id="none" hidden>Nothing matches. Try other words, or <a href="/contact">write to us</a>.</p>
+    <section class="block dark still">
+      <h2>Still stuck?</h2>
+      <p>Write to <a href={`mailto:${site.email}`}>{site.email}</a> with your phone model and what happened. We read every message.</p>
+    </section>
+  </main>
+  <script>
+    const q = document.getElementById('q') as HTMLInputElement;
+    const none = document.getElementById('none')!;
+    q.addEventListener('input', () => {
+      const words = q.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
+      let shown = 0;
+      document.querySelectorAll<HTMLElement>('[data-cat]').forEach((cat) => {
+        let inCat = 0;
+        cat.querySelectorAll<HTMLElement>('li').forEach((li) => {
+          const hit = words.every((w) => (li.dataset.text ?? '').includes(w));
+          li.hidden = !hit;
+          if (hit) inCat++;
+        });
+        cat.hidden = inCat === 0;
+        shown += inCat;
+      });
+      none.hidden = shown > 0;
+    });
+  </script>
+</Base>

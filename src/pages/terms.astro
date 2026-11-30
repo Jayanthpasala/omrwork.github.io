@@ -1,0 +1,21 @@
+---
+import { getEntry, render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+
+const entry = (await getEntry('legal', 'terms'))!;
+const { Content } = await render(entry);
+---
+<Base title={entry.data.title} description={entry.data.description} noindex={entry.data.draft}>
+  <header class="hero small">
+    <div class="wrap narrow">
+      <h1>{entry.data.title}</h1>
+      <p class="lede">Last updated {entry.data.updated}</p>
+    </div>
+  </header>
+  <main id="content" class="wrap narrow">
+    <article class="prose">
+      {entry.data.draft && <p class="draft">Draft: not in force yet. Needs the owner's review (and ideally a lawyer's) before it goes live.</p>}
+      <Content />
+    </article>
+  </main>
+</Base>

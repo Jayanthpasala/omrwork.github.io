@@ -1,0 +1,41 @@
+title: Truth Plus
+description: "Truth Plus is optional: no ads, no daily limits, planned routes, your full progress, more buddies and streak freezes. Weekly, monthly or yearly; cancel any time in your app store."
+hero:
+  kicker: Truth Plus
+  title: "A little more, if you want it."
+  lede: "Truth is free. Plus adds a few extras and keeps the servers, fixes and new features going."
+sections:
+  - id: free
+    kicker: Free, for everyone
+    title: "What stays free."
+    bullets:
+      - "Scanning, food log and calories"
+      - "Steps and water"
+      - "A tracked walk, run or ride every day"
+      - "3 meal estimates and 2 recipes a day"
+      - "Friends circles and a group walk"
+      - "Nimbu"
+  - id: plus
+    kicker: Plus
+    title: "What Plus adds."
+    bullets:
+      - "No ads"
+      - "No daily limits on walks, meal estimates, recipes or group walks"
+      - "Planned routes and loops"
+      - "Progress: Truth Score, body forecast, patterns and records"
+      - "More buddies and looks"
+      - "3 streak freezes a week"
+    tone: dark
+  - id: price
+    kicker: Price
+    title: "Weekly, monthly or yearly."
+    body: "Plus is a subscription through Google Play or the App Store. The price for your country is shown in the app before you buy. It renews until you cancel, and you can cancel any time in your store account."
+    link: { text: "How to cancel or restore Plus", href: "/help/cancel-plus" }
+faq:
+  - q: "Do I need Plus?"
+    a: "No. Truth works fully without it. Plus is for people who want a little more and want to support Truth."
+  - q: "I bought Plus on my old phone."
+    a: "Sign in with the same account on the new phone. Plus follows your account, and you can also tap Restore purchases."
+cta:
+  title: "Try Truth free."
+  body: "Plus is inside the app, whenever you want it."

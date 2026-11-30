@@ -1,0 +1,4 @@
+# PREVIEW ONLY (v2, before launch): keep search engines away from the new site until the app update that matches it
+# ships. Remove this rule on launch day, when the site moves to the real domain.
+/*
+  X-Robots-Tag: noindex, nofollow

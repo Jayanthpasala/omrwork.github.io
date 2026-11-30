@@ -1,0 +1,18 @@
+title: About
+description: "About Truth: an app for everyday people to eat well and move more, made by FreeLabs Studio, operated by PASALA JAYANTH, an individual developer."
+hero:
+  kicker: By FreeLabs Studio
+  title: "About Truth"
+  lede: "What the app is, who makes it and how it is funded."
+sections:
+  - id: what
+    title: "What Truth is"
+    body: "Truth is an app for everyday people who want to eat well and move more. It tracks walks, runs and rides, counts steps, scans packed food using data from Open Food Facts, and helps friends move together. Photos people add for missing products are published to Open Food Facts."
+  - id: who
+    title: "Who makes it"
+    body: "Truth is published under the name FreeLabs Studio, operated by PASALA JAYANTH, an individual developer based in Chennai, Tamil Nadu, India. FreeLabs Studio is not a registered company."
+    link: { text: "Contact us", href: "/contact" }
+  - id: funding
+    title: "How it's funded"
+    body: "Truth is free, supported by ads from Google AdMob and by people who choose Truth Plus. The privacy policy explains how ads and data work."
+    link: { text: "Privacy policy", href: "/privacy.html" }

@@ -1,0 +1,42 @@
+title: Move
+description: "Track walks, runs and rides on a map with Truth: distance, pace, calories and routes, steps all day, planned routes and loops, streaks and challenges."
+hero:
+  kicker: Move
+  title: "Walk, run, ride. Truth keeps up."
+  lede: "Tracking that just works: start, put the phone away, and see your route, distance and pace at the end."
+sections:
+  - id: track
+    kicker: Tracking
+    title: "Your route, distance and pace."
+    body: "Pick walk, run or ride and tap start. Truth follows your route on the map and keeps counting with the screen locked. At the end you see the whole route, your time, distance, pace and calories."
+    bullets:
+      - "Walks, runs and rides"
+      - "Keeps tracking with the screen locked"
+      - "Pause and resume any time"
+      - "Calories from your own weight"
+  - id: steps
+    kicker: Steps
+    title: "Steps, all day."
+    body: "Truth counts your steps all day from Health Connect on Android or Apple Health on iPhone, including steps from a watch that syncs there. Set a daily goal and close the ring."
+    link: { text: "Steps not counting?", href: "/help/steps-not-counting" }
+  - id: routes
+    kicker: "Routes · Plus"
+    title: "Plan where you go."
+    body: "Before you start, plan a route to a place, or a loop of about the distance you usually do. Truth draws it on the map and you follow it as you go. You can also do one of your own routes again."
+    bullets:
+      - "To a place: search and go"
+      - "A loop of about your usual distance, from where you are"
+      - "Your routes again"
+    tone: dark
+  - id: keep-going
+    kicker: Keep going
+    title: "Streaks, challenges and badges."
+    body: "Weekly challenges, streaks and badges keep you moving. With Plus, streak freezes save a streak on a day off."
+faq:
+  - q: "Does tracking drain the battery?"
+    a: "GPS uses some battery while you track, like any running app. When you're not tracking, Truth doesn't use GPS."
+  - q: "My phone stops tracking when the screen is off."
+    a: "Some phones stop apps in the background to save battery. The help center shows the setting to change for your phone brand."
+cta:
+  title: "Take Truth on your next walk."
+  body: "Free on Google Play and the App Store."

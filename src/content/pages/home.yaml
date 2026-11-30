@@ -1,0 +1,62 @@
+title: Truth
+description: "Truth helps everyday people eat well and move more: track walks, runs and rides on a map, scan food to see what's really inside, and walk together with friends."
+hero:
+  kicker: "Free on Android and iPhone"
+  title: "Eat well. Move more. See the truth."
+  lede: "One simple app for what you eat and how you move. Track walks, runs and rides on a map, scan any food to see what's really inside, and walk together with friends."
+sections:
+  - id: move
+    kicker: Move
+    title: "Every walk, run and ride, on a map."
+    body: "Start a walk, run or ride and Truth tracks the route, distance, pace and calories, even with the screen locked. Steps count all day in the background."
+    bullets:
+      - "Walks, runs and rides on a live map"
+      - "Distance, time, pace and calories"
+      - "Plan a route to a place, or a loop of your usual distance"
+      - "Streaks, weekly challenges and badges"
+    link: { text: "More about Move", href: "/move" }
+  - id: eat
+    kicker: Eat
+    title: "Scan any food. See what's really inside."
+    body: "Scan a barcode for a clear verdict, with sugar, oils and additives flagged and every ingredient explained in plain words. Log meals by breakfast, lunch, snacks and dinner, or just describe a meal and Truth estimates it."
+    bullets:
+      - "A clear verdict for packed food"
+      - "Every ingredient explained, allergens highlighted"
+      - "Describe a meal and get an estimate"
+      - "Cook with what you have"
+    link: { text: "More about Eat", href: "/eat" }
+    tone: dark
+  - id: together
+    kicker: Together
+    title: "Move more, together."
+    body: "Make a circle with friends and see each other's steps. Start a group walk and see everyone on the map while you walk together. Your location is shared only during that walk."
+    link: { text: "More about Together", href: "/together" }
+  - id: nimbu
+    kicker: Your buddy
+    title: "Meet Nimbu."
+    body: "Nimbu shows you around, cheers you on and nudges you at the right moments. With Plus, Nimbu brings friends and new looks."
+  - id: plus
+    kicker: Free and Plus
+    title: "Almost everything is free."
+    body: "Tracking, scanning, calories, recipes, friends and Nimbu are free, and they stay free. Truth Plus is optional: no ads, no daily limits, planned routes and your full progress. It also keeps Truth running."
+    link: { text: "See what Plus adds", href: "/plus" }
+    tone: dark
+  - id: privacy
+    kicker: Yours
+    title: "What you log stays yours."
+    body: "Your log lives on your phone first. Your account keeps a private backup that only you can see, and you can delete everything any time, in the app or on this site."
+    link: { text: "Read the privacy policy", href: "/privacy.html" }
+faq:
+  - q: "Is Truth free?"
+    a: "Yes. Almost everything is free and stays free, supported by ads. Truth Plus is optional and removes ads and daily limits."
+  - q: "Is Truth on iPhone and Android?"
+    a: "Yes, on Google Play for Android and on the App Store for iPhone."
+  - q: "Do I need an account?"
+    a: "Yes. You sign in once with Google or Apple, so your walks, meals and progress are backed up and come back on a new phone. You can delete your account and everything in it any time."
+  - q: "Where does the food data come from?"
+    a: "Packed foods come from Open Food Facts, a non-profit open database built by people around the world. It can be incomplete or out of date, so always check the pack. If a product is missing, you can add it with a few photos from inside Truth."
+  - q: "Is this medical advice?"
+    a: "No. Calories, steps, scores and forecasts are estimates to guide everyday choices. Always check the packaging, especially for allergies, and ask a doctor about your health."
+cta:
+  title: "Start your day with the truth."
+  body: "Free on Google Play and the App Store."

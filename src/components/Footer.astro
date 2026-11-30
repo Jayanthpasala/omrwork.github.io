@@ -1,0 +1,23 @@
+---
+import Logo from './Logo.astro';
+import { site } from '../data/site';
+const year = new Date().getFullYear();
+---
+<footer>
+  <div class="wrap">
+    <div class="f-top">
+      <a class="brand" href="/" aria-label="Truth home"><Logo /><span class="wordmark">truth<b>.</b></span></a>
+      <div class="f-links">
+        <a href="/move">Move</a><a href="/eat">Eat</a><a href="/together">Together</a><a href="/plus">Plus</a>
+        <a href="/help">Help</a><a href="/about">About</a><a href="/contact">Contact</a>
+      </div>
+    </div>
+    <p class="f-big" aria-hidden="true">truth<b>.</b></p>
+    <div class="f-small">
+      <span class="f-line">© {year} {site.studio} · Operated by {site.operator}, {site.place} · <a href="/privacy.html">Privacy Policy</a> · <a href="/terms">Terms of use</a> · <a href="/delete-account.html">Delete account</a> · <a href={`mailto:${site.email}`}>{site.email}</a></span>
+      <span>Product data from <a href={site.offUrl}>Open Food Facts</a>, available under the <a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License</a>.</span>
+      <span>Not medical advice. Always check the packaging.</span>
+      <span class="f-tm">Google Play is a trademark of Google LLC. App Store is a service mark of Apple Inc.</span>
+    </div>
+  </div>
+</footer>
