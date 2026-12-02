@@ -38,7 +38,7 @@ sections:
   - id: plus
     kicker: Free and Plus
     title: "Almost everything is free."
-    body: "Tracking, scanning, calories, recipes, friends and Nimbu are free, and they stay free. Truth Plus is optional: no ads, no daily limits, planned routes and your full progress. It also keeps Truth running."
+    body: "Tracking (as much as you like), scanning, calories, recipes, friends and Nimbu are free, and they stay free. Truth Plus is optional: Advanced insights and an AI coach for every walk, run and ride, planned routes and no ads. It also keeps Truth running."
     link: { text: "See what Plus adds", href: "/plus" }
     tone: dark
   - id: privacy
@@ -48,7 +48,7 @@ sections:
     link: { text: "Read the privacy policy", href: "/privacy.html" }
 faq:
   - q: "Is Truth free?"
-    a: "Yes. Almost everything is free and stays free, supported by ads. Truth Plus is optional and removes ads and daily limits."
+    a: "Yes. Almost everything is free and stays free, supported by ads, and tracking walks, runs and rides has no limit. Truth Plus is optional: Advanced insights, an AI coach, planned routes and no ads."
   - q: "Is Truth on iPhone and Android?"
     a: "Yes, on Google Play for Android and on the App Store for iPhone."
   - q: "Do I need an account?"

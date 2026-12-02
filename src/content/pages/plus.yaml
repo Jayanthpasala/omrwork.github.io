@@ -1,5 +1,5 @@
 title: Truth Plus
-description: "Truth Plus is optional: no ads, no daily limits, planned routes, your full progress, more buddies and streak freezes. Weekly, monthly or yearly; cancel any time in your app store."
+description: "Truth Plus is optional: Advanced insights and an AI coach for every walk, run and ride, planned routes, no ads, no daily AI limits, more buddies and streak freezes. Weekly, monthly or yearly; cancel any time in your app store."
 hero:
   kicker: Truth Plus
   title: "A little more, if you want it."
@@ -11,7 +11,7 @@ sections:
     bullets:
       - "Scanning, food log and calories"
       - "Steps and water"
-      - "A tracked walk, run or ride every day"
+      - "Unlimited walks, runs and rides on a map"
       - "3 meal estimates and 2 recipes a day"
       - "Friends circles and a group walk"
       - "Nimbu"
@@ -19,10 +19,12 @@ sections:
     kicker: Plus
     title: "What Plus adds."
     bullets:
-      - "No ads"
-      - "No daily limits on walks, meal estimates, recipes or group walks"
+      - "Advanced insights under every walk, run and ride: splits, pace, best efforts, your records and your weight"
+      - "An AI coach: a short note on each one"
+      - "Insights with graphs: distance per week, pace and weight trends"
       - "Planned routes and loops"
-      - "Progress: Truth Score, body forecast, patterns and records"
+      - "No ads"
+      - "No daily limits on meal estimates, recipes or group walks"
       - "More buddies and looks"
       - "3 streak freezes a week"
     tone: dark

@@ -9,10 +9,12 @@ Truth Plus is an optional subscription. Everything important in Truth stays free
 
 ## Plus adds
 
-- No ads
-- No daily limits on walks, meal estimates, recipes or group walks
+- Advanced insights under every walk, run and ride: splits, pace along the way, best efforts, your records, and your weight
+- An AI coach: a short note on each walk, run or ride
+- Insights with graphs: distance per week, pace and weight trends
 - Planned routes and loops
-- Progress: Truth Score, body forecast, patterns and records
+- No ads
+- No daily limits on meal estimates, recipes or group walks
 - More buddies and looks
 - 3 streak freezes a week
 

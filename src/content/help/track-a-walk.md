@@ -11,9 +11,9 @@ order: 1
 4. Tap **Pause** for a break and **Resume** to carry on.
 5. Tap **Finish** when you're done. You see the route on the map, your time, distance, pace and calories.
 
-## On the free plan
+## Free, as much as you like
 
-You can track one walk, run or ride a day for free. Plus removes the daily limit. [What Plus adds](/plus)
+Tracking walks, runs and rides has no limit on the free plan. With Plus you also get Advanced insights and an AI coach under each one. [What Plus adds](/plus)
 
 ## Calories
 

@@ -14,6 +14,7 @@ sections:
       - "Keeps tracking with the screen locked"
       - "Pause and resume any time"
       - "Calories from your own weight"
+      - "As many as you like, free"
   - id: steps
     kicker: Steps
     title: "Steps, all day."
@@ -27,6 +28,11 @@ sections:
       - "To a place: search and go"
       - "A loop of about your usual distance, from where you are"
       - "Your routes again"
+    tone: dark
+  - id: insights
+    kicker: "Insights · Plus"
+    title: "Know how it really went."
+    body: "Under every walk, run and ride: splits for each kilometre, pace along the way, your best efforts, how it compares with your records and with last time, your weight, and a short note from your AI coach. Graphs show your distance each week and your pace and weight over time."
     tone: dark
   - id: keep-going
     kicker: Keep going
