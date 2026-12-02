@@ -44,7 +44,7 @@ html { scroll-padding-top: 96px; }
   .nav-links { gap: 6px; }
   .nav-links a.link { display: none; }
   .menu { display: block; }
-  .subpage .chip-play { display: none; }
+  .subpage .nav .chip-play { display: none; }
   .subpage .back { display: inline; }
 }
 @media (max-width: 420px) {

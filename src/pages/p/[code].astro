@@ -1,0 +1,53 @@
+---
+// Product links shared from the app since version 1.5: https://truth.freefinance.site/p/<barcode>.
+// On Android the button opens Truth at this product when it is installed (the app's verified link for /p/), or Google
+// Play when it isn't. On iPhone, which can't open these links in the app yet, it goes to the App Store. Made on
+// demand (one page per barcode can't be built ahead), with a real 200 answer so WhatsApp and others show a preview.
+// The old site did the same from its 404 page; this keeps every link already shared working.
+import Base from '../../layouts/Base.astro';
+import Hero from '../../components/Hero.astro';
+import { site } from '../../data/site';
+
+export const prerender = false;
+
+const code = Astro.params.code ?? '';
+const valid = /^\d{8,14}$/.test(code);
+if (!valid) Astro.response.status = 404;
+
+const agent = Astro.request.headers.get('user-agent') ?? '';
+const android = /Android/i.test(agent);
+const iphone = /iPhone|iPad|iPod/i.test(agent);
+const intent =
+  `intent://truth.freefinance.site/p/${code}#Intent;scheme=https;package=com.foodscanrate.app;` +
+  `S.browser_fallback_url=${encodeURIComponent(site.playUrl)};end`;
+// The button depends on the phone, so caches must keep one copy per kind of browser.
+Astro.response.headers.set('Vary', 'User-Agent');
+---
+{valid ? (
+  <Base
+    title="See it in Truth"
+    description="Someone shared a product with you from Truth, the free food scanner. See its rating, ingredients and better choices."
+    noindex
+  >
+    <Hero kicker="Shared from Truth" title="See it in Truth." lede={`Someone shared a product with you from Truth, the free food scanner. Barcode ${code}.`} small>
+      <p>
+        {android && <a class="chip-play" id="open" href={intent}><span class="dot"></span>Open in Truth</a>}
+        {iphone && <a class="chip-play" id="open" href={site.appStoreUrl}><span class="dot"></span>Get Truth on the App Store</a>}
+        {!android && !iphone && (
+          <>
+            <a class="chip-play" href={site.playUrl}><span class="dot"></span>Google Play</a>
+            &nbsp;
+            <a class="chip-play" href={site.appStoreUrl}><span class="dot"></span>App Store</a>
+          </>
+        )}
+      </p>
+      {iphone && <p>Then scan the barcode in Truth to see the product.</p>}
+    </Hero>
+  </Base>
+) : (
+  <Base title="Page not found" description="This page doesn't exist." noindex>
+    <Hero kicker="404" title="Page not found." lede="This product link looks wrong. Try the home page or the help center." small>
+      <p><a class="chip-play" href="/"><span class="dot"></span>Go home</a> &nbsp; <a class="chip-play" href="/help"><span class="dot"></span>Help center</a></p>
+    </Hero>
+  </Base>
+)}
