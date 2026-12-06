@@ -77,7 +77,7 @@ You can stop using Truth and delete your account any time, in the app or at [/de
 ## 12. Law, disputes and contact
 
 - These terms are governed by the laws of **India**. If you live in another country and are a consumer, you also keep the protection of the mandatory laws of your country, and you may bring a claim in the courts where you live.
-- Otherwise, the courts of India have jurisdiction.
+- Otherwise, the courts in Chennai, Tamil Nadu, India have jurisdiction.
 - Before going to court, please contact us first so we can try to sort it out; most problems can be fixed quickly.
 - If any part of these terms can't be enforced, the rest still applies. If we don't enforce a term straight away, we can still enforce it later. These terms, the in-app exercise and coach terms and the Privacy Policy are the whole agreement between you and us about Truth.
 
