@@ -13,6 +13,7 @@ Truth Plus is an optional subscription. Everything important in Truth stays free
 - **Fitness and form**: building fitness, fresh or tired, over 12 weeks
 - **12-week trends**: your pace and weight, week by week
 - **Plan a route**: to any place, or a loop of your length
+- **On every activity**: race predictions after that run, fitness after it, and the same route compared
 - **No ads**, anywhere in the app
 - **3 streak freezes a week** instead of 1
 - **Unlimited** meal estimates and recipes (free: 3 and 2 a day)

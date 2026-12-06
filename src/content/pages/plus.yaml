@@ -1,5 +1,5 @@
 title: Truth Plus
-description: "Truth Plus is optional: race predictions, fitness and form, 12-week trends, planned routes, 3 streak freezes a week, no ads, unlimited meal estimates and recipes, and buddy looks. Weekly, monthly or yearly; cancel any time in your app store."
+description: "Truth Plus is optional: race predictions, fitness and form after every activity, same-route comparisons, 12-week trends, planned routes, 3 streak freezes a week, no ads, unlimited meal estimates and recipes, and buddy looks. Weekly, monthly or yearly; cancel any time in your app store."
 hero:
   kicker: Truth Plus
   title: "Train smarter with Plus."
@@ -15,6 +15,14 @@ sections:
       - "Plan a route: to any place, or a loop of your length"
     image: { src: "/assets/screens/v19-plus", alt: "The Truth Plus page in the app" }
     tone: dark
+  - id: every
+    kicker: On every activity
+    title: "What each run actually did."
+    body: "Open any walk, run or ride and Plus shows what it changed: how it moved your race predictions, what it added to your fitness, and every time you've done the same route, with the fastest marked."
+    bullets:
+      - "Race predictions after this run, faster or slower than before"
+      - "Fitness after this activity, and whether you're fresh or tired"
+      - "Same route: every time you did it, compared"
   - id: also
     kicker: Also with Plus
     title: "And a few more things."
