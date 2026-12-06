@@ -11,6 +11,8 @@ const section = z.object({
   body: z.string().optional(),
   bullets: z.array(z.string()).optional(),
   link: z.object({ text: z.string(), href: z.string() }).optional(),
+  /** A screen from the app: src without the ending; -360.webp and -720.webp are served. */
+  image: z.object({ src: z.string(), alt: z.string() }).optional(),
   tone: z.enum(['light', 'dark', 'volt']).default('light'),
 });
 
@@ -35,6 +37,8 @@ const help = defineCollection({
     description: z.string(),
     category: z.enum(helpCategories.map((c) => c.id) as [string, ...string[]]),
     order: z.number().default(100),
+    /** For a feature that is switched off in the current app: kept here, not published. */
+    hidden: z.boolean().default(false),
   }),
 });
 

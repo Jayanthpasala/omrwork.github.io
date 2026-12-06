@@ -1,41 +1,52 @@
 title: Truth Plus
-description: "Truth Plus is optional: Advanced insights and an AI coach for every walk, run and ride, planned routes, no ads, no daily AI limits, more buddies and streak freezes. Weekly, monthly or yearly; cancel any time in your app store."
+description: "Truth Plus is optional: race predictions, fitness and form, 12-week trends, planned routes, 3 streak freezes a week, no ads, unlimited meal estimates and recipes, and buddy looks. Weekly, monthly or yearly; cancel any time in your app store."
 hero:
   kicker: Truth Plus
-  title: "A little more, if you want it."
-  lede: "Truth is free. Plus adds a few extras and keeps the servers, fixes and new features going."
+  title: "Train smarter with Plus."
+  lede: "Recording, sharing, splits, records and your weekly goal stay free. Plus adds the numbers that help you train, removes the ads and keeps Truth independent."
 sections:
+  - id: training
+    kicker: Built for training
+    title: "Your own numbers, worked out for you."
+    bullets:
+      - "Race predictions: your 5K, 10K and half marathon times, from your runs"
+      - "Fitness and form: building fitness, fresh or tired, over 12 weeks"
+      - "12-week trends: your pace and weight, week by week"
+      - "Plan a route: to any place, or a loop of your length"
+    image: { src: "/assets/screens/v19-plus", alt: "The Truth Plus page in the app" }
+    tone: dark
+  - id: also
+    kicker: Also with Plus
+    title: "And a few more things."
+    bullets:
+      - "No ads, anywhere in the app"
+      - "3 streak freezes a week instead of 1"
+      - "Unlimited meal estimates (free: 3 a day)"
+      - "Unlimited recipes (free: 2 a day)"
+      - "Buddy looks: every hat, glasses, crown and colour"
   - id: free
     kicker: Free, for everyone
     title: "What stays free."
     bullets:
-      - "Scanning, food log and calories"
-      - "Steps and water"
-      - "Unlimited walks, runs and rides on a map"
-      - "3 meal estimates and 2 recipes a day"
-      - "Friends circles and a group walk"
-      - "Nimbu"
-  - id: plus
-    kicker: Plus
-    title: "What Plus adds."
-    bullets:
-      - "Advanced insights under every walk, run and ride: splits, pace, best efforts, your records and your weight"
-      - "An AI coach: a short note on each one"
-      - "Insights with graphs: distance per week, pace and weight trends"
-      - "Planned routes and loops"
-      - "No ads"
-      - "No daily limits on meal estimates, recipes or group walks"
-      - "More buddies and looks"
-      - "3 streak freezes a week"
-    tone: dark
+      - "Unlimited runs, walks and rides on a map"
+      - "Auto-pause, voice updates and cheers"
+      - "Splits, pace, climb and your activity page"
+      - "Sharing: stories, photos, stickers"
+      - "Weekly goal, streak, records and monthly challenge"
+      - "GPX and FIT files in and out"
+      - "Scanning, food log and water"
+      - "Nimbu, your buddy"
   - id: price
     kicker: Price
     title: "Weekly, monthly or yearly."
-    body: "Plus is a subscription through Google Play or the App Store. The price for your country is shown in the app before you buy. It renews until you cancel, and you can cancel any time in your store account."
+    body: "Plus is a subscription through Google Play or the App Store. The price for your country is shown in the app before you buy, and new members get their first month for less. It renews until you cancel, and you can cancel any time in your store account."
     link: { text: "How to cancel or restore Plus", href: "/help/cancel-plus" }
+    tone: dark
 faq:
   - q: "Do I need Plus?"
-    a: "No. Truth works fully without it. Plus is for people who want a little more and want to support Truth."
+    a: "No. Truth works fully without it. Plus is for people who train and want more from their numbers, and for anyone who wants to support Truth."
+  - q: "How are race predictions worked out?"
+    a: "From your best recent runs of 1 km or more recorded with GPS in the last 12 weeks, using a well-known formula for how pace changes with distance. They are estimates: they get better the more you run."
   - q: "I bought Plus on my old phone."
     a: "Sign in with the same account on the new phone. Plus follows your account, and you can also tap Restore purchases."
 cta:

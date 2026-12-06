@@ -1,6 +1,6 @@
 ---
 title: "Getting started with Truth"
-description: "Your first five minutes: sign in, set your goal, track a walk and scan a food."
+description: "Your first five minutes: sign in, tell Truth what you do, record a run or walk, and start your streak."
 category: start
 order: 1
 ---
@@ -11,16 +11,20 @@ Open Truth and sign in with **Google**, or with **Apple** on iPhone. Your accoun
 
 ## 2. Tell Truth about you
 
-Answer a few questions (height, weight, goal). Truth uses them for your daily calorie target and for the calories of your walks and runs. You can change them later on the **You** tab.
+Tell Truth what you do (run, walk or ride), pick a goal for each week, and choose whether to track food too. Your height and weight make the calories of your activities right. Change any of it later under **You** (your initial at the top right of Home).
 
 ## 3. Track your first walk
 
-On **Move**, pick walk, run or ride and tap **Start**. Allow location when asked. Put the phone away; Truth keeps tracking with the screen locked. Tap **Finish** at the end to see your route. [Tracking a walk, run or ride](/help/track-a-walk)
+Tap **Start a walk, run or ride**, pick one and tap **Start**. Allow location when asked. Put the phone away; Truth keeps recording with the screen locked. Tap **Finish** at the end to see your route. [Recording a run, walk or ride](/help/track-a-walk)
 
-## 4. Scan a food
+## 4. Keep your streak
 
-On **Eat**, tap **Scan** and point the camera at a barcode. You get a clear verdict and every ingredient explained. Tap **I ate this** to add it to your day. [Scanning a product](/help/scan-a-product)
+**Home** shows your streak on this month's calendar. Reach your steps goal every day to keep it going; a streak freeze saves a busy day. [Weekly goal and streak](/help/weekly-goal-and-streak)
 
-## 5. Close your rings
+## 5. Food, when you want it
 
-**Today** shows your food, steps and water for the day. Close them to keep your streak going.
+Tap **Food** on Home to scan a barcode, log a meal or add water. [Scanning a product](/help/scan-a-product)
+
+## The three tabs
+
+**Home** (start, streak, steps, food), **Move** (record, this week, Progress) and **Challenges** (the monthly challenge, the weekly steps challenge, your streak and records).

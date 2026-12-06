@@ -7,7 +7,7 @@ order: 1
 
 With **Truth Plus** you can plan where you go before you start.
 
-1. Open **Move** and tap **Plan a route**.
+1. Tap **Start a walk, run or ride** (on Home or Move), then **Plan a route**.
 2. Pick walk, run or ride, then choose:
    - **To a place**: search for a park, a street or a landmark.
    - **A loop of about X km**: a round trip from where you are. It starts at your usual distance; tap **Another way** for a different loop.

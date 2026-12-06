@@ -2,6 +2,7 @@
 title: "Group walks"
 description: "Walk together and see each other live on the map, only during the walk."
 category: together
+hidden: true
 order: 2
 ---
 

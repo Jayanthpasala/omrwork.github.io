@@ -2,6 +2,7 @@
 title: "Friends circles"
 description: "Make a circle, invite friends with a code, and see each other's steps."
 category: together
+hidden: true
 order: 1
 ---
 

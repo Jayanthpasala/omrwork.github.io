@@ -7,7 +7,7 @@ order: 2
 
 ## In the app (fastest)
 
-1. Open the **You** tab.
+1. Open **You**: your initial at the top right of Home.
 2. Tap your **account card**, then **Delete account**.
 3. Confirm. Truth deletes your backup, your activities and routes, and your account.
 

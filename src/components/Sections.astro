@@ -5,12 +5,27 @@ interface Props { page: CollectionEntry<'pages'>['data'] }
 const { page } = Astro.props;
 ---
 {page.sections.map((s) => (
-  <section class:list={['block', s.tone]} id={s.id}>
-    {s.kicker && <span class="kicker">{s.kicker}</span>}
-    <h2>{s.title}</h2>
-    {s.body && s.body.split('\n\n').map((para) => <p>{para}</p>)}
-    {s.bullets && <ul class="ticks">{s.bullets.map((b) => <li>{b}</li>)}</ul>}
-    {s.link && <a class="more" href={s.link.href}>{s.link.text} →</a>}
+  <section class:list={['block', s.tone, { 'has-shot': s.image }]} id={s.id}>
+    <div class="block-text">
+      {s.kicker && <span class="kicker">{s.kicker}</span>}
+      <h2>{s.title}</h2>
+      {s.body && s.body.split('\n\n').map((para) => <p>{para}</p>)}
+      {s.bullets && <ul class="ticks">{s.bullets.map((b) => <li>{b}</li>)}</ul>}
+      {s.link && <a class="more" href={s.link.href}>{s.link.text} →</a>}
+    </div>
+    {s.image && (
+      <img
+        class="shot"
+        src={`${s.image.src}-720.webp`}
+        srcset={`${s.image.src}-360.webp 360w, ${s.image.src}-720.webp 720w`}
+        sizes="(max-width: 760px) 70vw, 300px"
+        width="360"
+        height="780"
+        alt={s.image.alt}
+        loading="lazy"
+        decoding="async"
+      />
+    )}
   </section>
 ))}
 {page.faq.length > 0 && (

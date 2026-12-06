@@ -4,10 +4,10 @@ import Base from '../../layouts/Base.astro';
 import Hero from '../../components/Hero.astro';
 import { helpCategories, site } from '../../data/site';
 
-const articles = (await getCollection('help')).sort((a, b) => a.data.order - b.data.order || a.data.title.localeCompare(b.data.title));
+const articles = (await getCollection('help', (e) => !e.data.hidden)).sort((a, b) => a.data.order - b.data.order || a.data.title.localeCompare(b.data.title));
 const groups = helpCategories.map((c) => ({ ...c, items: articles.filter((a) => a.data.category === c.id) })).filter((g) => g.items.length);
 ---
-<Base title="Help" description="Help with Truth: tracking, routes, food scanning, friends, your account, Plus and your data.">
+<Base title="Help" description="Help with Truth: recording, routes, goals and streaks, sharing, food scanning, your account, Plus and your data.">
   <Hero kicker="Help center" title="How can we help?" lede="Short answers for everything in Truth. Can't find it? Write to us." small>
     <input class="help-search" id="q" type="search" placeholder="Search help, e.g. GPS, cancel Plus, new phone" aria-label="Search help">
   </Hero>

@@ -5,7 +5,7 @@ category: food
 order: 4
 ---
 
-Everything you eat goes into one food log on **Eat**, split into **breakfast, lunch, snacks and dinner**.
+Tap **Food** on Home (or **Log food**). Everything you eat goes into one food log, split into **breakfast, lunch, snacks and dinner**.
 
 ## Ways to add food
 

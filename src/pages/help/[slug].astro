@@ -4,7 +4,7 @@ import Base from '../../layouts/Base.astro';
 import { helpCategories, site } from '../../data/site';
 
 export async function getStaticPaths() {
-  const all = await getCollection('help');
+  const all = await getCollection('help', (e) => !e.data.hidden);
   return all.map((entry) => ({ params: { slug: entry.id }, props: { entry, all } }));
 }
 const { entry, all } = Astro.props;

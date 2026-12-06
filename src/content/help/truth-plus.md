@@ -9,14 +9,20 @@ Truth Plus is an optional subscription. Everything important in Truth stays free
 
 ## Plus adds
 
-- Advanced insights under every walk, run and ride: splits, pace along the way, best efforts, your records, and your weight
-- An AI coach: a short note on each walk, run or ride
-- Insights with graphs: distance per week, pace and weight trends
-- Planned routes and loops
-- No ads
-- No daily limits on meal estimates, recipes or group walks
-- More buddies and looks
-- 3 streak freezes a week
+- **Race predictions**: your 5K, 10K and half marathon times, from your runs
+- **Fitness and form**: building fitness, fresh or tired, over 12 weeks
+- **12-week trends**: your pace and weight, week by week
+- **Plan a route**: to any place, or a loop of your length
+- **No ads**, anywhere in the app
+- **3 streak freezes a week** instead of 1
+- **Unlimited** meal estimates and recipes (free: 3 and 2 a day)
+- **Buddy looks**: every hat, glasses, crown and colour
+
+You see a **PLUS** mark on each of these in the app. [Race predictions, fitness and form](/help/race-predictions-and-fitness)
+
+## Free for everyone
+
+Unlimited recording, auto-pause, voice updates and cheers, splits, your activity page, sharing, the weekly goal, your streak, records, GPX and FIT files, scanning and the food log.
 
 ## Price and billing
 

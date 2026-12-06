@@ -86,3 +86,10 @@ img { max-width: 100%; height: auto; }
 @media (max-width: 600px) {
   .store { font-size: 16px; }
 }
+
+/* A section with a screen from the app beside the words (stacked on phones). */
+.block.has-shot { display: grid; grid-template-columns: minmax(0, 1fr) minmax(200px, 300px); gap: clamp(20px, 4vw, 48px); align-items: center; }
+.block.has-shot .ticks { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.shot { width: 100%; height: auto; border-radius: 28px; box-shadow: 0 24px 48px -24px rgba(0,0,0,.35); border: 6px solid var(--ink); background: var(--paper); }
+.block.dark .shot { border-color: #2a2a2a; }
+@media (max-width: 760px) { .block.has-shot { grid-template-columns: 1fr; } .shot { max-width: 300px; justify-self: center; } }

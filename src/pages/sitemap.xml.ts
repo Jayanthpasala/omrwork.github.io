@@ -8,7 +8,7 @@ export const prerender = true;
 export const GET: APIRoute = async ({ site }) => {
   const base = (site?.href ?? 'https://truth.freefinance.site/').replace(/\/$/, '');
   const pages = await getCollection('pages', (p) => p.id !== 'home');
-  const help = await getCollection('help');
+  const help = await getCollection('help', (e) => !e.data.hidden);
   const terms = await getEntry('legal', 'terms');
 
   const paths = [

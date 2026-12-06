@@ -1,48 +1,83 @@
 title: Move
-description: "Track walks, runs and rides on a map with Truth: distance, pace, calories and routes, steps all day, planned routes and loops, streaks and challenges."
+description: "Record runs, walks and rides with Truth: live map, auto-pause, spoken updates from 100 m to 5 km, cheers at personal bests, metres climbed, splits, your activity page, GPX and FIT files, steps all day."
 hero:
   kicker: Move
-  title: "Walk, run, ride. Truth keeps up."
-  lede: "Tracking that just works: start, put the phone away, and see your route, distance and pace at the end."
+  title: "Run, walk, ride. Truth keeps up."
+  lede: "Recording that just works: tap Start, put the phone away, and see your route, pace, splits and climb at the end."
 sections:
   - id: track
-    kicker: Tracking
+    kicker: Recording
     title: "Your route, distance and pace."
-    body: "Pick walk, run or ride and tap start. Truth follows your route on the map and keeps counting with the screen locked. At the end you see the whole route, your time, distance, pace and calories."
+    body: "Pick run, walk or ride and tap Start. Truth follows your route on the map and keeps recording with the screen locked, even if the app is closed. Finish to see the whole route, time, distance, pace, metres climbed and calories."
     bullets:
-      - "Walks, runs and rides"
-      - "Keeps tracking with the screen locked"
+      - "Runs, walks and rides"
+      - "Keeps going with the screen locked"
       - "Pause and resume any time"
+      - "Moving time and time with stops"
       - "Calories from your own weight"
       - "As many as you like, free"
+    link: { text: "Recording a run, walk or ride", href: "/help/track-a-walk" }
+  - id: settings
+    kicker: Recording settings
+    title: "Auto-pause, voice and cheers."
+    body: "Auto-pause stops the clock at a crossing or a red light and starts it again when you move. Voice updates tell you distance, time and pace as often as you like, from every 100 metres to every 5 km, and your music gets quieter while it speaks. Cheers tell you when you're close to a personal best, beat one, or go further or faster than last time."
+    bullets:
+      - "Auto-pause, on by default"
+      - "Voice updates every 100 m to 5 km"
+      - "Cheers: personal bests, yesterday, last time"
+      - "Works with the screen locked"
+    image: { src: "/assets/screens/v19-record", alt: "Recording settings in Truth" }
+    link: { text: "Recording settings", href: "/help/recording-settings" }
+    tone: dark
+  - id: activity
+    kicker: Your activity
+    title: "Every detail, on one page."
+    body: "Each activity gets its own page: the route on a map you can open full screen, a splits table with the climb for each kilometre, an elevation chart, and the second row of numbers: metres climbed, time with stops and active calories. Name it, add a note, or delete it."
+    bullets:
+      - "Splits and pace for every kilometre, free"
+      - "Elevation chart and metres climbed"
+      - "Names and notes"
+      - "Full-screen map"
+    link: { text: "Your activity page", href: "/help/your-activity-page" }
+  - id: progress
+    kicker: Progress
+    title: "A goal for each week."
+    body: "Choose times a week or kilometres a week and keep a streak of weeks. Progress shows your month in numbers, distance every week, your personal records and every activity you've done."
+    image: { src: "/assets/screens/v19-progress", alt: "Progress in Truth: weekly goal, the month and personal records" }
+    link: { text: "Weekly goal and streak", href: "/help/weekly-goal-and-streak" }
+  - id: files
+    kicker: Your history
+    title: "Bring your runs with you."
+    body: "Add a GPX or FIT file from your watch or another app and it shows up with its route, splits and climb, in date order. The same activity is never added twice. Export any Truth activity as a GPX file too."
+    link: { text: "Adding and exporting files", href: "/help/activity-files" }
+    tone: dark
   - id: steps
     kicker: Steps
     title: "Steps, all day."
-    body: "Truth counts your steps all day from Health Connect on Android or Apple Health on iPhone, including steps from a watch that syncs there. Set a daily goal and close the ring."
+    body: "Truth counts your steps all day from Health Connect on Android or Apple Health on iPhone, including steps from a watch that syncs there. Reach your goal every day to grow your streak."
     link: { text: "Steps not counting?", href: "/help/steps-not-counting" }
   - id: routes
     kicker: "Routes · Plus"
     title: "Plan where you go."
-    body: "Before you start, plan a route to a place, or a loop of about the distance you usually do. Truth draws it on the map and you follow it as you go. You can also do one of your own routes again."
+    body: "Before you start, plan a route to a place, or a loop of about the distance you usually do. Truth draws it on the map with numbered turns, and you follow it as you go. You can also do one of your own routes again."
     bullets:
       - "To a place: search and go"
-      - "A loop of about your usual distance, from where you are"
+      - "A loop of about your usual distance"
       - "Your routes again"
+    link: { text: "Planning a route", href: "/help/plan-a-route" }
     tone: dark
-  - id: insights
-    kicker: "Insights · Plus"
-    title: "Know how it really went."
-    body: "Under every walk, run and ride: splits for each kilometre, pace along the way, your best efforts, how it compares with your records and with last time, your weight, and a short note from your AI coach. Graphs show your distance each week and your pace and weight over time."
-    tone: dark
-  - id: keep-going
-    kicker: Keep going
-    title: "Streaks, challenges and badges."
-    body: "Weekly challenges, streaks and badges keep you moving. With Plus, streak freezes save a streak on a day off."
+  - id: privacy
+    kicker: Route privacy
+    title: "Your home stays hidden."
+    body: "When you share, the start and end of your route are hidden, 200 metres by default, and so are the places you choose. Your routes stay private unless you share them yourself."
+    link: { text: "Route privacy", href: "/help/route-privacy" }
 faq:
-  - q: "Does tracking drain the battery?"
-    a: "GPS uses some battery while you track, like any running app. When you're not tracking, Truth doesn't use GPS."
-  - q: "My phone stops tracking when the screen is off."
+  - q: "Does recording drain the battery?"
+    a: "GPS uses some battery while you record, like any running app. When you're not recording, Truth doesn't use GPS."
+  - q: "My phone stops recording when the screen is off."
     a: "Some phones stop apps in the background to save battery. The help center shows the setting to change for your phone brand."
+  - q: "How does Truth know how much I climbed?"
+    a: "On phones with a barometer, from the air pressure while you move, which is the most exact. On other phones, from GPS heights, which are less exact."
 cta:
-  title: "Take Truth on your next walk."
+  title: "Take Truth on your next run."
   body: "Free on Google Play and the App Store."

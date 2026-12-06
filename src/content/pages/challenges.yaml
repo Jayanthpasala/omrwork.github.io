@@ -1,0 +1,33 @@
+title: Challenges
+description: "Challenges in Truth: a 50 km challenge every month, a weekly steps challenge, your steps streak with levels and streak freezes, and your personal records. Friends and clubs are coming."
+hero:
+  kicker: Challenges
+  title: "Something to aim for, every week."
+  lede: "Truth's Challenges tab: your goals and records, in one place."
+sections:
+  - id: month
+    kicker: Every month
+    title: "50 km this month."
+    body: "Everyone gets the same challenge each month: 50 km of runs, walks and rides. Join it, watch the bar fill up, and share the sticker the day you make it."
+  - id: week
+    kicker: Every week
+    title: "The weekly steps challenge."
+    body: "A steps target for the week, with the days left and how far you've come."
+    tone: dark
+  - id: streak
+    kicker: Streak
+    title: "Days in a row, with levels."
+    body: "Reach your steps goal every day to grow your streak and climb its levels. A streak freeze saves a missed day each week, and Plus gives you 3."
+    link: { text: "Weekly goal and streak", href: "/help/weekly-goal-and-streak" }
+  - id: records
+    kicker: Records
+    title: "Your personal bests."
+    body: "Your longest run, walk and ride, and your fastest 1K, 5K and 10K. Every record has its own share sticker."
+    tone: dark
+  - id: coming
+    kicker: Coming soon
+    title: "Better with friends."
+    body: "Next in Truth: follow friends, give kudos, join clubs with a code and climb the monthly leaderboard. You'll choose who sees each activity, and your start and end stay hidden."
+cta:
+  title: "Take on this month's challenge."
+  body: "Free on Google Play and the App Store."

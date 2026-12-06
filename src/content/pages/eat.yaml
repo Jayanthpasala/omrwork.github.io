@@ -1,29 +1,41 @@
-title: Eat
-description: "Scan packed food with Truth for a clear verdict and every ingredient explained, log meals by breakfast, lunch, snacks and dinner, estimate a meal from a description, and cook with what you have."
+title: Food
+description: "Food in Truth, one tap from Home: scan packed food for a clear verdict with every ingredient explained, log meals by breakfast, lunch, snacks and dinner, describe a meal for an estimate, plan meals, cook with what you have, expiry dates, diet and allergies."
 hero:
-  kicker: Eat
+  kicker: Food, when you want it
   title: "Know what you eat."
-  lede: "Scan a pack, log a meal or just describe it. Truth keeps it simple and honest."
+  lede: "Food lives one tap from Home. Scan a pack, log a meal or just describe it. Truth keeps it simple and honest."
 sections:
   - id: scan
     kicker: Scan
     title: "Scan any pack. Get a clear verdict."
-    body: "Point the camera at a barcode. Truth shows a clear verdict with sugar, oils and additives flagged, and explains every ingredient in plain words, with allergens highlighted."
+    body: "Point the camera at a barcode. Truth shows a clear verdict with sugar, oils and additives flagged, explains every ingredient in plain words, highlights allergens and suggests better choices. Compare two products side by side."
+    bullets:
+      - "A clear verdict for packed food"
+      - "Every ingredient explained"
+      - "Allergens and your diet flagged"
+      - "Better choices and compare"
     link: { text: "How verdicts work", href: "/help/how-verdicts-work" }
   - id: log
     kicker: Food log
     title: "Your day, meal by meal."
-    body: "Everything you eat goes into one log: breakfast, lunch, snacks and dinner, each with its time. Log a scan, search dishes, or describe what you ate and Truth estimates it."
+    body: "Everything you eat goes into one log: breakfast, lunch, snacks and dinner, each with its time. Log a scan, search dishes, or describe what you ate and Truth estimates it. Water is one tap a glass."
     bullets:
       - "Breakfast, lunch, snacks and dinner"
       - "Search dishes or scan a pack"
       - "Describe a meal, get an estimate"
       - "Water, one tap a glass"
+      - "Your calendar: every day, food and moves"
+    link: { text: "Logging meals", href: "/help/log-meals" }
     tone: dark
-  - id: cook
-    kicker: Cook
-    title: "Cook with what you have."
-    body: "Type what's in your kitchen and get a recipe with steps and calories per serving. Save the ones you like and add them to your day in one tap."
+  - id: plan
+    kicker: Plan and cook
+    title: "Plan your meals. Cook with what you have."
+    body: "Plan meals on a calendar for the day or the week. Type what's in your kitchen and get a recipe with steps and calories per serving, then add it to your day in one tap."
+  - id: dates
+    kicker: Dates and diet
+    title: "Expiry dates and your diet."
+    body: "Read expiry and batch dates from the pack with the camera, and see what's expiring soon. Tell Truth your diet and allergies once, and every product warns you."
+    tone: dark
   - id: missing
     kicker: Open Food Facts
     title: "Missing product? Add it."

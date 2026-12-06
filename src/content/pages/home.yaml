@@ -1,62 +1,96 @@
 title: Truth
-description: "Truth helps everyday people eat well and move more: track walks, runs and rides on a map, scan food to see what's really inside, and walk together with friends."
+description: "Truth is the everyday fitness app: record runs, walks and rides free with auto-pause, spoken updates and climbing, keep a streak, set a weekly goal, beat your records and share them. Food, when you want it."
 hero:
   kicker: "Free on Android and iPhone"
-  title: "Eat well. Move more. See the truth."
-  lede: "One simple app for what you eat and how you move. Track walks, runs and rides on a map, scan any food to see what's really inside, and walk together with friends."
+  title: "The everyday fitness app."
+  lede: "Record runs, walks and rides free, as many as you like. Keep a streak, set a weekly goal, beat your records and share every one of them."
 sections:
-  - id: move
-    kicker: Move
-    title: "Every walk, run and ride, on a map."
-    body: "Start a walk, run or ride and Truth tracks the route, distance, pace and calories, even with the screen locked. Steps count all day in the background."
+  - id: record
+    kicker: Record
+    title: "Every run, walk and ride, on a map."
+    body: "Tap Start and put the phone away. Truth follows your route with the screen locked, stops the clock when you stop, and talks to you as you go."
     bullets:
-      - "Walks, runs and rides on a live map"
-      - "Distance, time, pace and calories"
-      - "Plan a route to a place, or a loop of your usual distance"
-      - "Streaks, weekly challenges and badges"
-    link: { text: "More about Move", href: "/move" }
-  - id: eat
-    kicker: Eat
-    title: "Scan any food. See what's really inside."
-    body: "Scan a barcode for a clear verdict, with sugar, oils and additives flagged and every ingredient explained in plain words. Log meals by breakfast, lunch, snacks and dinner, or just describe a meal and Truth estimates it."
+      - "Runs, walks and rides on a live map"
+      - "Auto-pause at crossings and red lights"
+      - "Spoken updates, every 100 m to 5 km"
+      - "Cheers when you near or beat a personal best"
+      - "Metres climbed, splits and pace"
+      - "Free and unlimited"
+    image: { src: "/assets/screens/v19-record", alt: "Truth's recording settings: auto-pause, voice updates every 500 m and cheers" }
+    link: { text: "More about recording", href: "/move" }
+  - id: streak
+    kicker: Streak
+    title: "Don't break the chain."
+    body: "Home shows your streak on this month's calendar: one bright band that grows every day you reach your steps goal, a flame on the newest day, and a snowflake where a streak freeze saved a busy day."
     bullets:
-      - "A clear verdict for packed food"
-      - "Every ingredient explained, allergens highlighted"
-      - "Describe a meal and get an estimate"
-      - "Cook with what you have"
-    link: { text: "More about Eat", href: "/eat" }
+      - "Days in a row at your steps goal"
+      - "A free streak freeze every week (3 with Plus)"
+      - "Steps all day from Health Connect or Apple Health"
+    image: { src: "/assets/screens/v19-home", alt: "Truth's Home: start button, 11-day streak on the December calendar, steps and food" }
     tone: dark
-  - id: together
-    kicker: Together
-    title: "Move more, together."
-    body: "Make a circle with friends and see each other's steps. Start a group walk and see everyone on the map while you walk together. Your location is shared only during that walk."
-    link: { text: "More about Together", href: "/together" }
+  - id: progress
+    kicker: Progress
+    title: "See yourself get fitter."
+    body: "Set a weekly goal, times a week or kilometres, and keep a streak of weeks. Your month in numbers, distance every week and your personal records: longest, fastest 1K, 5K and 10K."
+    bullets:
+      - "Weekly goal and a streak of weeks"
+      - "Your month: distance, time, climb, days active"
+      - "Personal records, each one shareable"
+      - "A 50 km challenge every month"
+    image: { src: "/assets/screens/v19-progress", alt: "Truth's Progress: weekly goal, your December in numbers and personal records" }
+    link: { text: "Weekly goal and streak", href: "/help/weekly-goal-and-streak" }
+  - id: share
+    kicker: Share
+    title: "Share it the way you like."
+    body: "Every run, record, week and month becomes a sticker. Put it in your Instagram story, on one of your own photos, save it to your photos, copy it into a chat, or send it anywhere. Your start and end stay hidden."
+    bullets:
+      - "Instagram story sticker"
+      - "On your own photo"
+      - "Save, copy or send anywhere"
+      - "Start, end and your places hidden"
+    link: { text: "Sharing your activity", href: "/help/share-your-activity" }
+    tone: dark
+  - id: plus
+    kicker: Truth Plus
+    title: "Train smarter with Plus."
+    body: "Recording, sharing, splits, records and your weekly goal stay free. Plus adds the numbers that help you train: race predictions, fitness and form, 12-week trends and planned routes, with no ads."
+    bullets:
+      - "Race predictions: 5K, 10K, half marathon"
+      - "Fitness and form over 12 weeks"
+      - "12-week pace and weight trends"
+      - "Plan a route: to a place, or a loop"
+      - "3 streak freezes a week"
+      - "No ads"
+    image: { src: "/assets/screens/v19-plus", alt: "The Truth Plus page: race predictions, fitness and form, 12-week trends and plan a route" }
+    link: { text: "See what Plus adds", href: "/plus" }
+  - id: eat
+    kicker: Food, when you want it
+    title: "Scan any food. See what's really inside."
+    body: "One tap from Home: scan a barcode for a clear verdict with every ingredient explained, log meals by breakfast, lunch, snacks and dinner, describe a meal for an estimate, or cook with what you have."
+    link: { text: "More about food", href: "/eat" }
+    tone: dark
   - id: nimbu
     kicker: Your buddy
     title: "Meet Nimbu."
-    body: "Nimbu shows you around, cheers you on and nudges you at the right moments. With Plus, Nimbu brings friends and new looks."
-  - id: plus
-    kicker: Free and Plus
-    title: "Almost everything is free."
-    body: "Tracking (as much as you like), scanning, calories, recipes, friends and Nimbu are free, and they stay free. Truth Plus is optional: Advanced insights and an AI coach for every walk, run and ride, planned routes and no ads. It also keeps Truth running."
-    link: { text: "See what Plus adds", href: "/plus" }
-    tone: dark
+    body: "Nimbu shows you around, cheers you on and nudges you at the right moments. Rename your buddy, and with Plus, dress them up."
   - id: privacy
     kicker: Yours
-    title: "What you log stays yours."
-    body: "Your log lives on your phone first. Your account keeps a private backup that only you can see, and you can delete everything any time, in the app or on this site."
+    title: "What you do stays yours."
+    body: "Your activities and log live on your phone first. Your account keeps a private backup only you can see, and you can delete everything any time, in the app or on this site."
     link: { text: "Read the privacy policy", href: "/privacy.html" }
 faq:
   - q: "Is Truth free?"
-    a: "Yes. Almost everything is free and stays free, supported by ads, and tracking walks, runs and rides has no limit. Truth Plus is optional: Advanced insights, an AI coach, planned routes and no ads."
+    a: "Yes. Recording runs, walks and rides has no limit, and sharing, splits, records, the weekly goal and your streak are free, supported by ads. Truth Plus is optional: race predictions, fitness and form, 12-week trends, planned routes, more streak freezes and no ads."
   - q: "Is Truth on iPhone and Android?"
     a: "Yes, on Google Play for Android and on the App Store for iPhone."
+  - q: "Can I bring my old runs?"
+    a: "Yes. Export a GPX or FIT file from your watch or another app, then add it in Truth on Progress, under Recent activities. You can export any Truth activity as a GPX file too."
   - q: "Do I need an account?"
-    a: "Yes. You sign in once with Google or Apple, so your walks, meals and progress are backed up and come back on a new phone. You can delete your account and everything in it any time."
+    a: "Yes. You sign in once with Google or Apple, so your activities, meals and progress are backed up and come back on a new phone. You can delete your account and everything in it any time."
   - q: "Where does the food data come from?"
     a: "Packed foods come from Open Food Facts, a non-profit open database built by people around the world. It can be incomplete or out of date, so always check the pack. If a product is missing, you can add it with a few photos from inside Truth."
   - q: "Is this medical advice?"
-    a: "No. Calories, steps, scores and forecasts are estimates to guide everyday choices. Always check the packaging, especially for allergies, and ask a doctor about your health."
+    a: "No. Calories, steps, predictions and scores are estimates to guide everyday choices. Always check the packaging, especially for allergies, and ask a doctor about your health."
 cta:
-  title: "Start your day with the truth."
+  title: "Take Truth on your next run."
   body: "Free on Google Play and the App Store."
