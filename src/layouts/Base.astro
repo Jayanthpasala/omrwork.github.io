@@ -11,7 +11,7 @@ interface Props {
 }
 const { title, description, noindex = false } = Astro.props;
 const canonical = new URL(Astro.url.pathname.replace(/\.html$/, '').replace(/\/index$/, '/'), site.url).href;
-const fullTitle = title === site.name ? 'Truth: eat well, move more' : `${title} · Truth`;
+const fullTitle = title === site.name ? 'Truth: the everyday fitness app' : `${title} · Truth`;
 ---
 <!doctype html>
 <html lang="en">
