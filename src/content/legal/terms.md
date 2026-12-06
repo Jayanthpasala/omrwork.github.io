@@ -9,7 +9,7 @@ These terms apply to the Truth app on phones and watches and to this website ("T
 
 ## 1. Who can use Truth
 
-Truth is for adults aged **18 or older**. You can record activities without an account; some features (backup, Truth Plus on more than one device, group features) need you to sign in with a Google or Apple account. Keep your account secure; you are responsible for what happens in it.
+Truth is for adults aged **18 or older**. To use the app you sign in with a Google or Apple account; your account keeps your backup and your Truth Plus. Keep your account secure; you are responsible for what happens in it.
 
 ## 2. What Truth is, and what it isn't
 

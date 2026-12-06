@@ -14,6 +14,7 @@ export const site = {
 /** Main menu, in order. */
 export const nav = [
   { href: '/move', label: 'Move' },
+  { href: '/train', label: 'Train' },
   { href: '/eat', label: 'Food' },
   { href: '/challenges', label: 'Challenges' },
   { href: '/plus', label: 'Plus' },
@@ -25,6 +26,8 @@ export const helpCategories = [
   { id: 'start', label: 'Getting started' },
   { id: 'move', label: 'Tracking and GPS' },
   { id: 'routes', label: 'Routes' },
+  { id: 'train', label: 'Coach and workouts' },
+  { id: 'watch', label: 'Watches' },
   { id: 'food', label: 'Food and scanning' },
   { id: 'progress', label: 'Goals, streaks and sharing' },
   { id: 'together', label: 'Friends and group walks' },

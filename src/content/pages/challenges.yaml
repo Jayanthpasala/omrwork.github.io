@@ -1,5 +1,5 @@
 title: Challenges
-description: "Challenges in Truth: a 50 km challenge every month, a weekly steps challenge, your steps streak with levels and streak freezes, and your personal records. Friends and clubs are coming."
+description: "Challenges in Truth: a 50 km challenge every month, a weekly steps challenge, your steps streak with levels and streak freezes, your personal records, and workout and monthly challenges with badges. Friends and clubs are coming."
 hero:
   kicker: Challenges
   title: "Something to aim for, every week."
@@ -23,6 +23,12 @@ sections:
     kicker: Records
     title: "Your personal bests."
     body: "Your longest run, walk and ride, and your fastest 1K, 5K and 10K. Every record has its own share sticker."
+    tone: dark
+  - id: workouts
+    kicker: Workout challenges
+    title: "30 days of squats? Go on."
+    body: "On the Workouts page you'll find workout challenges (a 7-day starter, 30-day squat, plank and push-up, 14-day core and 21-day mobility) and a new set of monthly challenges with badges, from 400 active minutes to 8 strength workouts."
+    link: { text: "Workout challenges", href: "/help/workout-challenges" }
     tone: dark
   - id: coming
     kicker: Coming soon

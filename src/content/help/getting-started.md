@@ -25,6 +25,10 @@ Tap **Start a walk, run or ride**, pick one and tap **Start**. Allow location wh
 
 Tap **Food** on Home to scan a barcode, log a meal or add water. [Scanning a product](/help/scan-a-product)
 
+## 6. Get a plan (optional)
+
+Tap **Get a plan made for you** on Home and the coach builds your weeks. [Getting started with the coach](/help/coach-and-plan)
+
 ## The three tabs
 
-**Home** (start, streak, steps, food), **Move** (record, this week, Progress) and **Challenges** (the monthly challenge, the weekly steps challenge, your streak and records).
+**Home** (start, streak, steps, food), **Move** (record, this week, Progress, Workouts and your coach) and **Challenges** (the monthly challenge, the weekly steps challenge, your streak and records).

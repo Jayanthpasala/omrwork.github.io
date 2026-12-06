@@ -1,9 +1,9 @@
 title: Truth
-description: "Truth is the everyday fitness app: record runs, walks and rides free with auto-pause, spoken updates and climbing, keep a streak, set a weekly goal, beat your records and share them. Food, when you want it."
+description: "Truth is the everyday fitness app: record runs, walks and rides free, train with a coach and a plan, follow guided workouts, record from your Wear OS watch or Apple Watch, keep a streak and beat your records. Food, when you want it."
 hero:
   kicker: "Free on Android and iPhone"
   title: "The everyday fitness app."
-  lede: "Record runs, walks and rides free, as many as you like. Keep a streak, set a weekly goal, beat your records and share every one of them."
+  lede: "Record runs, walks and rides free, as many as you like. Train with a coach and a plan that moves with you, from your phone or your watch."
 sections:
   - id: record
     kicker: Record
@@ -18,6 +18,24 @@ sections:
       - "Free and unlimited"
     image: { src: "/assets/screens/v19-record", alt: "Truth's recording settings: auto-pause, voice updates every 500 m and cheers" }
     link: { text: "More about recording", href: "/move" }
+  - id: coach
+    kicker: New · Coach
+    title: "A coach and a plan that move with you."
+    body: "Tell the coach your goal, your days and where you are now, and get a week-by-week plan for running, walking or strength. Every workout sits on your training calendar, and guided strength workouts show every move."
+    bullets:
+      - "Plans for walking, 5K to half marathon, and strength"
+      - "Your own training calendar: drag to move"
+      - "Run, walk and guided strength workouts"
+      - "Workout challenges with badges"
+      - "First week free"
+    image: { src: "/assets/screens/v110-coach", alt: "Truth's coach: Run my first 5K, the coach's note for today and the week's workouts" }
+    link: { text: "Coach and workouts", href: "/train" }
+    tone: dark
+  - id: watch
+    kicker: New · Watch
+    title: "Start from your wrist."
+    body: "Truth is on Wear OS watches and Apple Watch. Start a walk, run or ride on the watch, see your time, distance, pace and heart rate, and it's saved in Truth on your phone. Today's workout from your plan is there too."
+    link: { text: "Truth on your watch", href: "/help/watch-apps" }
   - id: streak
     kicker: Streak
     title: "Don't break the chain."
@@ -53,8 +71,9 @@ sections:
   - id: plus
     kicker: Truth Plus
     title: "Train smarter with Plus."
-    body: "Recording, sharing, splits, records and your weekly goal stay free. Plus adds the numbers that help you train: race predictions, fitness and form, 12-week trends and planned routes, with no ads."
+    body: "Recording, sharing, splits, records, your weekly goal and the watch apps stay free. Plus adds the coach and the numbers that help you train, with no ads."
     bullets:
+      - "Your coach, training calendar and guided workouts"
       - "Race predictions: 5K, 10K, half marathon"
       - "Fitness and form over 12 weeks"
       - "12-week pace and weight trends"
@@ -80,9 +99,11 @@ sections:
     link: { text: "Read the privacy policy", href: "/privacy.html" }
 faq:
   - q: "Is Truth free?"
-    a: "Yes. Recording runs, walks and rides has no limit, and sharing, splits, records, the weekly goal and your streak are free, supported by ads. Truth Plus is optional: race predictions, fitness and form, 12-week trends, planned routes, more streak freezes and no ads."
+    a: "Yes. Recording runs, walks and rides has no limit, and sharing, splits, records, the weekly goal, your streak and the watch apps are free, supported by ads. Truth Plus is optional: the coach and guided workouts (the first week is free), race predictions, fitness and form, 12-week trends, planned routes, more streak freezes and no ads."
   - q: "Is Truth on iPhone and Android?"
     a: "Yes, on Google Play for Android and on the App Store for iPhone."
+  - q: "Does Truth work on my watch?"
+    a: "Yes, on Wear OS watches (Wear OS 3 and newer) and Apple Watch. Start a walk, run or ride on the watch and it's saved in Truth on your phone. You can also add GPX or FIT files from any other watch."
   - q: "Can I bring my old runs?"
     a: "Yes. Export a GPX or FIT file from your watch or another app, then add it in Truth on Progress, under Recent activities. You can export any Truth activity as a GPX file too."
   - q: "Do I need an account?"

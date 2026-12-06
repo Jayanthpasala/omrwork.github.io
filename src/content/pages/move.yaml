@@ -45,6 +45,11 @@ sections:
     body: "Choose times a week or kilometres a week and keep a streak of weeks. Progress shows your month in numbers, distance every week, your personal records and every activity you've done."
     image: { src: "/assets/screens/v19-progress", alt: "Progress in Truth: weekly goal, the month and personal records" }
     link: { text: "Weekly goal and streak", href: "/help/weekly-goal-and-streak" }
+  - id: watch
+    kicker: On your watch
+    title: "Leave the phone, take the watch."
+    body: "With Truth on a Wear OS watch or Apple Watch, start a walk, run or ride from your wrist and see time, distance, pace and heart rate. A tap on the wrist marks every kilometre, and the activity is saved in Truth on your phone when you finish."
+    link: { text: "Truth on your watch", href: "/help/watch-apps" }
   - id: files
     kicker: Your history
     title: "Bring your runs with you."

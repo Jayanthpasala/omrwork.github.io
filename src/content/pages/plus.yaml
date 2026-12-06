@@ -1,10 +1,21 @@
 title: Truth Plus
-description: "Truth Plus is optional: race predictions, fitness and form after every activity, same-route comparisons, 12-week trends, planned routes, 3 streak freezes a week, no ads, unlimited meal estimates and recipes, and buddy looks. Weekly, monthly or yearly; cancel any time in your app store."
+description: "Truth Plus is optional: your coach with a training plan, training calendar, guided workouts and workout challenges, race predictions, fitness and form after every activity, same-route comparisons, 12-week trends, planned routes, 3 streak freezes a week, no ads, unlimited meal estimates and recipes, and buddy looks. Weekly, monthly or yearly; cancel any time in your app store."
 hero:
   kicker: Truth Plus
   title: "Train smarter with Plus."
-  lede: "Recording, sharing, splits, records and your weekly goal stay free. Plus adds the numbers that help you train, removes the ads and keeps Truth independent."
+  lede: "Recording, sharing, splits, records, your weekly goal and the watch apps stay free. Plus adds a coach and the numbers that help you train, removes the ads and keeps Truth independent."
 sections:
+  - id: coach
+    kicker: Coach and workouts
+    title: "A coach and a plan, made for you."
+    body: "The first week of your plan is free to try. After that, the coach and workouts are part of Plus."
+    bullets:
+      - "Your coach: a plan for your goal and days that changes with you"
+      - "Training calendar: every workout on its day and time; drag to move"
+      - "Guided workouts: each move shown, sets, rest timer and your next weight"
+      - "Workout challenges: 30-day squat, plank, push-up and more, with badges"
+    image: { src: "/assets/screens/v110-coach", alt: "Truth's coach with a week-by-week plan" }
+    link: { text: "Coach and workouts", href: "/train" }
   - id: training
     kicker: Built for training
     title: "Your own numbers, worked out for you."
@@ -37,6 +48,7 @@ sections:
     title: "What stays free."
     bullets:
       - "Unlimited runs, walks and rides on a map"
+      - "The Wear OS and Apple Watch apps"
       - "Auto-pause, voice updates and cheers"
       - "Splits, pace, climb and your activity page"
       - "Sharing: stories, photos, stickers"
@@ -52,7 +64,7 @@ sections:
     tone: dark
 faq:
   - q: "Do I need Plus?"
-    a: "No. Truth works fully without it. Plus is for people who train and want more from their numbers, and for anyone who wants to support Truth."
+    a: "No. Truth works fully without it. Plus is for people who want a coach and a plan, or more from their numbers, and for anyone who wants to support Truth."
   - q: "How are race predictions worked out?"
     a: "From your best recent runs of 1 km or more recorded with GPS in the last 12 weeks, using a well-known formula for how pace changes with distance. They are estimates: they get better the more you run."
   - q: "I bought Plus on my old phone."
