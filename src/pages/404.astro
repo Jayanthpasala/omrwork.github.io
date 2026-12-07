@@ -1,9 +1,47 @@
 ---
 import Base from '../layouts/Base.astro';
 import Hero from '../components/Hero.astro';
+import { site } from '../data/site';
 ---
 <Base title="Page not found" description="This page doesn't exist." noindex>
-  <Hero kicker="404" title="Page not found." lede="The page may have moved. Try the home page or the help center." small>
-    <p><a class="chip-play" href="/"><span class="dot"></span>Go home</a> &nbsp; <a class="chip-play" href="/help"><span class="dot"></span>Help center</a></p>
-  </Hero>
+  <div id="missing">
+    <Hero kicker="404" title="Page not found." lede="The page may have moved. Try the home page or the help center." small>
+      <p><a class="chip-play" href="/"><span class="dot"></span>Go home</a> &nbsp; <a class="chip-play" href="/help"><span class="dot"></span>Help center</a></p>
+    </Hero>
+  </div>
+  <!-- Product links shared from the app (/p/<barcode>). On hosts that can't make pages on demand (GitHub Pages), the
+       404 page shows them, as the old site did. On Cloudflare the real page in src/pages/p answers first. -->
+  <div id="product" hidden>
+    <Hero kicker="Shared from Truth" title="See it in Truth." lede="Someone shared a product with you from Truth, the free food scanner." small>
+      <p id="code"></p>
+      <p>
+        <a class="chip-play" id="open-play" href={site.playUrl}><span class="dot"></span>Google Play</a>
+        &nbsp;
+        <a class="chip-play" id="open-ios" href={site.appStoreUrl}><span class="dot"></span>App Store</a>
+      </p>
+    </Hero>
+  </div>
 </Base>
+<script is:inline define:vars={{ play: site.playUrl }}>
+  (function () {
+    var m = location.pathname.match(/^\/p\/(\d{8,14})\/?$/);
+    if (!m) return;
+    var code = m[1];
+    document.title = 'See it in Truth';
+    document.getElementById('missing').hidden = true;
+    document.getElementById('product').hidden = false;
+    document.getElementById('code').textContent = 'Barcode ' + code + '.';
+    var ua = navigator.userAgent;
+    var playLink = document.getElementById('open-play');
+    var iosLink = document.getElementById('open-ios');
+    if (/Android/i.test(ua)) {
+      // Opens Truth at this product when it is installed, otherwise Google Play.
+      playLink.href = 'intent://truth.freefinance.site/p/' + code + '#Intent;scheme=https;package=com.foodscanrate.app;S.browser_fallback_url=' + encodeURIComponent(play) + ';end';
+      playLink.lastChild.textContent = 'Open in Truth';
+      iosLink.hidden = true;
+    } else if (/iPhone|iPad|iPod/i.test(ua)) {
+      playLink.hidden = true;
+      iosLink.lastChild.textContent = 'Get Truth on the App Store';
+    }
+  })();
+</script>
