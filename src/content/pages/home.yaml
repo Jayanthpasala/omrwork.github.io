@@ -1,7 +1,7 @@
 title: Truth
 description: "Truth is the everyday fitness app: record runs, walks and rides free, train with a coach and a plan, follow guided workouts, record from your Wear OS watch or Apple Watch, keep a streak and beat your records. Food, when you want it."
 hero:
-  kicker: "Free on Android and iPhone"
+  kicker: "Free on Android. iPhone coming soon"
   title: "The everyday fitness app."
   lede: "Record runs, walks and rides free, as many as you like. Train with a coach and a plan that moves with you, from your phone or your watch."
 sections:
@@ -101,7 +101,7 @@ faq:
   - q: "Is Truth free?"
     a: "Yes. Recording runs, walks and rides has no limit, and sharing, splits, records, the weekly goal, your streak and the watch apps are free, supported by ads. Truth Plus is optional: the coach and guided workouts (the first week is free), race predictions, fitness and form, 12-week trends, planned routes, more streak freezes and no ads."
   - q: "Is Truth on iPhone and Android?"
-    a: "Yes, on Google Play for Android and on the App Store for iPhone."
+    a: "Truth is on Google Play for Android now. The iPhone app is on its way to the App Store."
   - q: "Does Truth work on my watch?"
     a: "Yes, on Wear OS watches (Wear OS 3 and newer) and Apple Watch. Start a walk, run or ride on the watch and it's saved in Truth on your phone. You can also add GPX or FIT files from any other watch."
   - q: "Can I bring my old runs?"
@@ -114,4 +114,4 @@ faq:
     a: "No. Calories, steps, predictions and scores are estimates to guide everyday choices. Always check the packaging, especially for allergies, and ask a doctor about your health."
 cta:
   title: "Take Truth on your next run."
-  body: "Free on Google Play and the App Store."
+  body: "Free on Google Play. iPhone coming soon."

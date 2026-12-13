@@ -20,7 +20,7 @@ const here = Astro.url.pathname.replace(/\.html$/, '');
           {nav.map((n) => <a href={n.href}>{n.label}</a>)}
           <a href="/me">My Truth (sign in)</a>
           <a href={site.playUrl} target="_blank" rel="noopener">Google Play</a>
-          <a href={site.appStoreUrl} target="_blank" rel="noopener">App Store</a>
+          {site.iphoneLive ? <a href={site.appStoreUrl} target="_blank" rel="noopener">App Store</a> : <span class="soon">App Store: coming soon</span>}
         </div>
       </details>
     </div>

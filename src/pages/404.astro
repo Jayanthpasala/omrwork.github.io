@@ -17,12 +17,12 @@ import { site } from '../data/site';
       <p>
         <a class="chip-play" id="open-play" href={site.playUrl}><span class="dot"></span>Google Play</a>
         &nbsp;
-        <a class="chip-play" id="open-ios" href={site.appStoreUrl}><span class="dot"></span>App Store</a>
+        {site.iphoneLive ? <a class="chip-play" id="open-ios" href={site.appStoreUrl}><span class="dot"></span>App Store</a> : <span class="chip-play" id="open-ios"><span class="dot"></span>iPhone: coming soon</span>}
       </p>
     </Hero>
   </div>
 </Base>
-<script is:inline define:vars={{ play: site.playUrl }}>
+<script is:inline define:vars={{ play: site.playUrl, iphoneLive: site.iphoneLive }}>
   (function () {
     var m = location.pathname.match(/^\/p\/(\d{8,14})\/?$/);
     if (!m) return;
@@ -41,7 +41,7 @@ import { site } from '../data/site';
       iosLink.hidden = true;
     } else if (/iPhone|iPad|iPod/i.test(ua)) {
       playLink.hidden = true;
-      iosLink.lastChild.textContent = 'Get Truth on the App Store';
+      if (iphoneLive) iosLink.lastChild.textContent = 'Get Truth on the App Store';
     }
   })();
 </script>
