@@ -4,12 +4,18 @@ import Base from '../layouts/Base.astro';
 import Hero from '../components/Hero.astro';
 import Sections from '../components/Sections.astro';
 import StoreButtons from '../components/StoreButtons.astro';
+import Trailer from '../components/Trailer.astro';
 
 const page = (await getEntry('pages', 'home'))!.data;
 ---
 <Base title="Truth" description={page.description}>
   <Hero kicker={page.hero.kicker} title={page.hero.title} lede={page.hero.lede} stores />
+  <div class="walkway">
+    <button class="buddy b-walk" type="button" data-buddy="nimbu" data-walk data-quiet data-sound="/assets/nimbu-hi.mp3" aria-label="Nimbu, your coach. Tap to say hi"></button>
+  </div>
+  <script is:inline src="/assets/buddies.js" defer></script>
   <main id="content" class="wrap sections">
+    <Trailer id="bxgcyWpobpM" title="See Truth in 20 seconds." />
     <Sections page={page} />
     {page.cta && (
       <section class="block volt" id="get">
