@@ -95,3 +95,16 @@ img { max-width: 100%; height: auto; }
 .shot { width: 100%; height: auto; border-radius: 28px; box-shadow: 0 24px 48px -24px rgba(0,0,0,.35); border: 6px solid var(--ink); background: var(--paper); }
 .block.dark .shot { border-color: #2a2a2a; }
 @media (max-width: 760px) { .block.has-shot { grid-template-columns: 1fr; } .shot { max-width: 300px; justify-self: center; } }
+
+/* Nimbu walks along the bottom of the hero (assets/buddies.js), as on the 1.7 site. */
+.buddy { position: relative; display: inline-block; width: 120px; aspect-ratio: 1; padding: 0; border: 0; background: none; cursor: pointer; font: inherit; color: inherit; -webkit-tap-highlight-color: transparent; }
+.buddy .b-art { display: block; width: 100%; height: 100%; transition: transform .2s; }
+.buddy .b-art svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.buddy.hop .b-art { animation: hop .6s cubic-bezier(.3,1.6,.5,1); }
+.buddy .b-say { position: absolute; left: 50%; bottom: 100%; transform: translate(-50%, 8px) scale(.9); width: max-content; max-width: 230px; background: var(--card); color: var(--ink); font-weight: 800; font-size: 15px; line-height: 1.3; padding: 10px 14px; border-radius: 16px; box-shadow: 0 14px 30px -10px rgba(0,0,0,.35); opacity: 0; pointer-events: none; transition: opacity .2s, transform .25s cubic-bezier(.3,1.5,.5,1); z-index: 3; }
+.buddy .b-say::after { content: ""; position: absolute; left: 50%; top: 100%; margin-left: -7px; border: 7px solid transparent; border-top-color: var(--card); }
+.buddy.talking .b-say { opacity: 1; transform: translate(-50%, 0) scale(1); }
+.walkway { position: relative; height: 0; z-index: 5; overflow-x: clip; overflow-y: visible; }
+.b-walk { position: absolute; left: 0; bottom: -9px; width: 110px; }
+.b-walk .b-art svg { transform-origin: 45% 50%; }
+@keyframes hop { 0% { transform: translateY(0); } 35% { transform: translateY(-26px) rotate(-6deg); } 70% { transform: translateY(0) scale(1.06, .94); } 100% { transform: none; } }

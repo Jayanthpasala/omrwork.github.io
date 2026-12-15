@@ -3,7 +3,7 @@
 (function () {
   var INK = '#0B0B0C', HANDLE = '#1C1C1E', BLUSH = '#FF7A8A';
   var BUDDIES = {
-    nimbu:  { name: 'Nimbu',  color: '#D4FF3A', acc: 'headband',   girl: true,  lines: ['Hi, welcome to Truth!', 'Scan a snack with me?', 'Let\'s close your rings today.', 'Almost everything here is free!'] },
+    nimbu:  { name: 'Nimbu',  color: '#D4FF3A', acc: 'headband',   girl: true,  lines: ['Hi, I\'m Nimbu, your coach!', 'Let\'s run your first 5K.', 'Rest day? Stretch with me.', 'Walk, run or ride. I\'ll cheer!'] },
     aam:    { name: 'Aam',    color: '#FF9F0A', acc: 'chef',       girl: true,  lines: ['Got rice and dal? I\'ll make a recipe.', 'Home cook, at your service!'] },
     pudina: { name: 'Pudina', color: '#3DD6C6', acc: 'glasses',    girl: false, lines: ['I read every label for you.', 'That E-number? I\'ll explain it.'] },
     jamun:  { name: 'Jamun',  color: '#A78BFA', acc: 'headphones', girl: false, lines: ['Walk with me? Music\'s on.', 'Ten more minutes, you\'ve got this.'] },
