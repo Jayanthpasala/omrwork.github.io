@@ -1,6 +1,6 @@
 ---
 title: "Getting started with Truth"
-description: "Your first five minutes: sign in, tell Truth what you do, record a run or walk, and start your streak."
+description: "Your first five minutes: sign in, meet your buddy, record a run or walk, and start your streak."
 category: start
 order: 1
 ---
@@ -11,11 +11,11 @@ Open Truth and sign in with **Google**, or with **Apple** on iPhone. Your accoun
 
 ## 2. Tell Truth about you
 
-Tell Truth what you do (run, walk or ride), pick a goal for each week, and choose whether to track food too. Your height and weight make the calories of your activities right. Change any of it later under **You** (your initial at the top right of Home).
+Name your buddy, tell Truth your name and gender, and what brings you here. That's all it needs to start. Add your birthday, height and weight later in your profile to make your calories right: tap your picture at the top right of Home, then yourself, then **Edit profile**.
 
 ## 3. Track your first walk
 
-Tap **Start a walk, run or ride**, pick one and tap **Start**. Allow location when asked. Put the phone away; Truth keeps recording with the screen locked. Tap **Finish** at the end to see your route. [Recording a run, walk or ride](/help/track-a-walk)
+On **Home**, tap **Start** next to **Move today**, pick walk, run, cycle or mixed, and tap **Start**. Can't run the whole way? Turn on **Run + walk**. [How run + walk works](/help/run-walk) Allow location when asked. Put the phone away; Truth keeps recording with the screen locked. Tap **Finish** at the end to see your route. [Recording a run, walk or ride](/help/track-a-walk)
 
 ## 4. Keep your streak
 
@@ -23,12 +23,12 @@ Tap **Start a walk, run or ride**, pick one and tap **Start**. Allow location wh
 
 ## 5. Food, when you want it
 
-Tap **Food** on Home to scan a barcode, log a meal or add water. [Scanning a product](/help/scan-a-product)
+On Home, tap **Log** next to **Eat today** to scan a barcode or log a meal. [Scanning a product](/help/scan-a-product)
 
 ## 6. Get a plan (optional)
 
-Tap **Get a plan made for you** on Home and the coach builds your weeks. [Getting started with the coach](/help/coach-and-plan)
+Open **Workouts** and, under **From your coach**, tap the card that says your buddy can plan your week. The coach builds your weeks. [Getting started with the coach](/help/coach-and-plan)
 
-## The three tabs
+## The four tabs
 
-**Home** (start, streak, steps, food), **Move** (record, this week, Progress, Workouts and your coach) and **Challenges** (the monthly challenge, the weekly steps challenge, your streak and records).
+**Home** (today: move, workout, eat, and your streak), **Move** (record, this week and Progress), **Workouts** (your coach, workout series, exercises and history) and **Challenges** (the monthly challenge, the weekly steps challenge, your streak and records).

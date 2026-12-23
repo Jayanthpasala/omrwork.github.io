@@ -8,8 +8,8 @@ export const site = {
   email: 'omrwork41@gmail.com',
   playUrl: 'https://play.google.com/store/apps/details?id=com.foodscanrate.app',
   appStoreUrl: 'https://apps.apple.com/app/id6833518323',
-  /** The iPhone app is on the App Store. false = App Store buttons say "Coming soon" (Android went first, 1.10). */
-  iphoneLive: false,
+  /** The iPhone app is on the App Store. false = App Store buttons say "Coming soon" (live since 19 Dec 2026). */
+  iphoneLive: true,
   offUrl: 'https://world.openfoodfacts.org',
   /** Sign in with Apple on the website (My Truth). Off until the Apple Services ID and Firebase's Apple key are set up. */
   appleWebSignIn: false,

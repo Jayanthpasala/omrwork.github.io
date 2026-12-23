@@ -15,7 +15,7 @@ On for everyone. When you stop (a crossing, a red light), the clock stops and th
 
 Off until you turn them on. Drag the slider to choose how often: every **100 metres** up to every **5 km**. Each update says your distance, time and average pace (rides: average speed), for example: "2 kilometres. Time 12 minutes 30 seconds. Average pace 6 minutes 15 per kilometre."
 
-Your music gets quieter while the voice speaks, then comes back. It works with the screen locked. The voice is your phone's own; nothing is sent anywhere.
+Your music gets quieter while the voice speaks, then comes back. On **Android** it works with the screen locked. On **iPhone** the voice speaks while Truth is on screen. The voice is your phone's own; nothing is sent anywhere.
 
 ## Cheers
 

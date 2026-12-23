@@ -14,13 +14,16 @@ Tap any activity on Move or Progress to open its page.
 - **Splits**: your pace for every kilometre, with the climb in each one. Free for everyone.
 - An **elevation chart**, when the phone recorded heights.
 
+- **Replay your route** (Plus): watch it from start to finish on the map, with your pace and height. Pause, drag back and forth, or play it faster.
+- For **Run + walk** and **Mixed**: how long you ran and walked, with each part in its own colour on the map.
+
 ## Name it, add a note
 
 Tap the menu (three dots) and **Edit name and notes**. Without a name, Truth calls it by the time of day, like "Morning run". Clear the name to go back to that.
 
 ## Change the kind
 
-Recorded a run as a walk? Use the menu to change it to a run, walk or ride.
+Recorded a run as a walk? Use the menu to change it to a run, walk or ride. Mixed activities stay mixed.
 
 ## Delete it
 

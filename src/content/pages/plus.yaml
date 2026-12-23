@@ -1,20 +1,20 @@
 title: Truth Plus
-description: "Truth Plus is optional: your coach with a training plan, training calendar, guided workouts and workout challenges, race predictions, fitness and form after every activity, same-route comparisons, 12-week trends, planned routes, 3 streak freezes a week, no ads, unlimited meal estimates and recipes, and buddy looks. Weekly, monthly or yearly; cancel any time in your app store."
+description: "Truth Plus is optional: your coach with a training plan, training calendar, all workout series and workout challenges, route replay, race predictions, fitness and form after every activity, same-route comparisons, 12-week trends, planned routes, 3 streak freezes a week, no ads, unlimited meal estimates and recipes, and buddy looks. Weekly, monthly or yearly; cancel any time in your app store."
 hero:
   kicker: Truth Plus
   title: "Train smarter with Plus."
-  lede: "Recording, sharing, splits, records, your weekly goal and the watch apps stay free. Plus adds a coach and the numbers that help you train, removes the ads and keeps Truth independent."
+  lede: "Recording, run + walk, sharing, splits, records, your weekly goal and the watch apps stay free. Plus adds a coach and the numbers that help you train, removes the ads and keeps Truth independent."
 sections:
   - id: coach
     kicker: Coach and workouts
     title: "A coach and a plan, made for you."
-    body: "The first week of your plan is free to try. After that, the coach and workouts are part of Plus."
+    body: "The first week of your plan is free to try. After that, the coach and the other workout series are part of Plus. The full body series stays free."
     bullets:
       - "Your coach: a plan for your goal and days that changes with you"
       - "Training calendar: every workout on its day and time; drag to move"
-      - "Guided workouts: each move shown, sets, rest timer and your next weight"
+      - "All workout series: HIIT, legs and glutes, upper body, core, stretching, dumbbells and gym strength"
       - "Workout challenges: 30-day squat, plank, push-up and more, with badges"
-    image: { src: "/assets/screens/v110-coach", alt: "Truth's coach with a week-by-week plan" }
+    image: { src: "/assets/screens/v112-coach", alt: "Truth's coach with a week-by-week plan" }
     link: { text: "Coach and workouts", href: "/train" }
   - id: training
     kicker: Built for training
@@ -31,6 +31,7 @@ sections:
     title: "What each run actually did."
     body: "Open any walk, run or ride and Plus shows what it changed: how it moved your race predictions, what it added to your fitness, and every time you've done the same route, with the fastest marked."
     bullets:
+      - "Replay your route from start to finish, with your pace and height"
       - "Race predictions after this run, faster or slower than before"
       - "Fitness after this activity, and whether you're fresh or tired"
       - "Same route: every time you did it, compared"
@@ -48,6 +49,8 @@ sections:
     title: "What stays free."
     bullets:
       - "Unlimited runs, walks and rides on a map"
+      - "Run + walk, with the 10-step plan"
+      - "The full body workout series and every exercise"
       - "The Wear OS and Apple Watch apps"
       - "Auto-pause, voice updates and cheers"
       - "Splits, pace, climb and your activity page"

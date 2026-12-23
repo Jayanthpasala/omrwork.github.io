@@ -13,10 +13,16 @@ Each run or walk in your plan says what to do, for example **Run 1 min · walk 1
 
 ## Strength workouts
 
-- Each move is shown by an **animated figure**, with form tips.
+- Each move is shown by a **woman or a man**, matching your profile, from two sides, with steps and tips. Tap **Slow** on the exercise page to see the form.
 - Enter your **reps and weight** for each set; Truth suggests your next weight from what you did last time.
 - A **rest timer** runs between sets. Tap **Skip rest** when you're ready, or **Skip this set**.
 - Turn the voice on or off with **Voice on / Voice off**.
+
+## Workout series
+
+Open **Workouts**, then **Library**, then **Workouts**. There are eight series: full body (free), HIIT, legs and glutes, upper body, core, stretch and mobility, dumbbells at home and gym strength (with Plus). Pick one and tap **Start**.
+
+Under **Exercises** you'll find all 81 moves by body part, with search. They're free to look at.
 
 ## When you finish
 

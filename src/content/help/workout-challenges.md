@@ -5,11 +5,11 @@ category: train
 order: 4
 ---
 
-Open **Move**, then **Workouts**, then the **Challenges** tab.
+Open **Workouts**, then **Challenges** at the top.
 
 ## Workout challenges
 
-- **7-day starter**: seven short full-body workouts to build the habit
+- **7-day starter**: seven short full-body workouts to build the habit (free)
 - **30-day squat**: more squats each day, rest every fourth day
 - **30-day plank**: from 20 seconds to a minute and a half
 - **30-day push-up**: knee push-ups to full push-ups

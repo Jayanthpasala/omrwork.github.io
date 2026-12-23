@@ -9,7 +9,7 @@ The coach makes you a plan for your goal and changes it as you go. The **first w
 
 ## Make your plan
 
-1. On **Home** (or **Move**), tap the coach card: **Get a plan made for you**.
+1. Open **Workouts** and, under **From your coach**, tap the card that says your buddy can plan your week.
 2. **What do you want to do?** Walk more, run your first 5K, run a faster 5K, run 10K, run a half marathon, lose weight by moving, stay consistent, or get stronger at home or in the gym.
 3. **Which days can you train?** Pick 2 to 6 days and your usual time. Rest days are part of the plan.
 4. **Where are you now?** A few honest questions (for example how long you can run without stopping, or how many push-ups and squats in a row). Too easy is fine: the plan grows with you.

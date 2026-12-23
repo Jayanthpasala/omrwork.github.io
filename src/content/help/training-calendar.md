@@ -1,11 +1,19 @@
 ---
-title: "Using the training calendar"
-description: "See every workout of your plan by week, day or time, drag workouts to another day, add your own and get reminders."
+title: "Using the calendar"
+description: "One calendar for runs, walks, rides, workouts and meals. Drag planned workouts to another day, add your own and get reminders."
 category: train
 order: 2
 ---
 
-Your plan lives on Truth's own **training calendar**. Open it from the calendar button at the top of the coach page, or from the **Workouts** page.
+Truth has **one calendar** for everything: runs, walks and rides (orange), workouts (green) and food (blue). Open it from the calendar button at the top of **Move**, or tap your streak on **Home**.
+
+- **Schedule**: day by day in time order, what you did and what's planned
+- **Day**, **Week** and **Month**: the same, closer or further away
+- **+**: log food, start a walk, run or ride, or do a workout
+
+## Edit your plan
+
+Open **Workouts**, then **This week**, to move the workouts of your coach's plan.
 
 ## Week, day and time
 
