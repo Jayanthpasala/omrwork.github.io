@@ -1,12 +1,10 @@
 title: Train
 description: "Train with Truth: a coach that makes you a week-by-week plan for walking, running or strength and changes it as you go, your own training calendar, 81 exercises shown by a woman or a man, workout series for home and gym, one calendar for everything, workout challenges, and watch apps for Wear OS and Apple Watch."
 hero:
-  kicker: Coach and workouts
   title: "A coach and a plan that move with you."
   lede: "Tell the coach your goal, your days and where you are now. Get a plan for running, walking or strength, with every workout on your calendar and every move shown."
 sections:
   - id: coach
-    kicker: Your coach
     title: "A plan for your goal and your days."
     body: "Pick a goal: walk more, run your first 5K, a faster 5K, 10K or a half marathon, lose weight by moving, stay consistent, or get stronger at home or in the gym. Choose your days and how long you have, answer a few questions about where you are now, and the coach builds your weeks.\n\nThe plan moves with you. Missed days, hard weeks and good weeks change what comes next, and your coach leaves you a short note each day."
     bullets:
@@ -19,7 +17,6 @@ sections:
     image: { src: "/assets/screens/v112-coach", alt: "Truth's coach: Run my first 5K, 8 weeks, 3 days a week, today's note from the coach and the week's workouts" }
     link: { text: "Getting started with the coach", href: "/help/coach-and-plan" }
   - id: calendar
-    kicker: One calendar
     title: "Runs, workouts and meals together."
     body: "One calendar shows everything: the runs and workouts your coach planned, what you did and what you ate. Look at it as a schedule, a day, a week or a month. Busy on Wednesday? Open Edit your plan and drag the workout to another day or time."
     bullets:
@@ -32,7 +29,6 @@ sections:
     link: { text: "Using the calendar", href: "/help/training-calendar" }
     tone: dark
   - id: guided
-    kicker: Guided workouts
     title: "Every move shown. Every set counted."
     body: "A woman or a man, matching your profile, does each of the 81 exercises from two sides, with steps and tips. Follow along at home or in the gym and log your sets as you go. Run and walk workouts tell you exactly what to do (for example run 1 min, walk 1:30, 8 times), and you record them with Truth's tracker."
     bullets:
@@ -44,7 +40,6 @@ sections:
     image: { src: "/assets/screens/v112-move", alt: "An exercise in Truth: an illustrated man doing a squat, with side, back and slow buttons and how to do it" }
     link: { text: "Guided workouts", href: "/help/guided-workouts" }
   - id: workouts
-    kicker: Workouts
     title: "Eight series. Full body is free."
     body: "The Workouts tab has your coach's workout for today, eight workout series, every exercise by body part, the history of your sets, and challenges if you want something to aim for."
     bullets:
@@ -56,7 +51,6 @@ sections:
     link: { text: "Workout challenges", href: "/help/workout-challenges" }
     tone: dark
   - id: watch
-    kicker: On your watch
     title: "Start from your wrist."
     body: "Truth has apps for Wear OS watches and Apple Watch. Start a walk, run or ride on the watch and see your time, distance, pace and heart rate as you go. When you finish, the activity is saved in Truth on your phone, and on Apple Watch in Apple Health too. Today's workout from your plan is on the watch."
     bullets:
@@ -67,7 +61,6 @@ sections:
       - "The watch apps are free"
     link: { text: "Truth on your watch", href: "/help/watch-apps" }
   - id: safe
-    kicker: Train safely
     title: "General guidance, not medical advice."
     body: "The coach's plans and notes are general fitness guidance made by software. Talk to a doctor before you start or change a plan, especially if you have a health condition, and stop if anything hurts. You exercise at your own risk."
     link: { text: "Read the terms", href: "/terms" }
@@ -82,4 +75,4 @@ faq:
     a: "Wear OS watches with Wear OS 3 or newer, and Apple Watch. Install Truth on the watch from Google Play on a Wear OS watch, or from the Watch app on your iPhone."
 cta:
   title: "Get a plan made for you."
-  body: "Free for Android and iPhone. The first week of the coach is free."
+  body: "The first week of the coach is free."

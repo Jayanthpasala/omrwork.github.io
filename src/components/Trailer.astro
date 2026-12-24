@@ -1,11 +1,9 @@
 ---
 // The 1.10 app trailer. Shows our own poster; YouTube (privacy-enhanced mode) loads only after a tap.
-interface Props { id: string; title: string }
-const { id, title } = Astro.props;
+interface Props { id: string }
+const { id } = Astro.props;
 ---
-<section class="block dark trailer" id="trailer">
-  <span class="kicker">Trailer</span>
-  <h2>{title}</h2>
+<div class="trailer" id="trailer">
   <button class="trailer-frame" type="button" data-yt={id} aria-label="Play the Truth trailer">
     <img
       src="/assets/trailer/poster-1280.webp"
@@ -17,13 +15,12 @@ const { id, title } = Astro.props;
       loading="lazy"
       decoding="async"
     />
-    <span class="trailer-play" aria-hidden="true"><span class="tri"></span>Play trailer · 0:20</span>
+    <span class="trailer-play" aria-hidden="true"><span class="tri"></span>Watch the trailer</span>
   </button>
-  <p class="trailer-note">20 seconds, the real app with sample data. Plays from YouTube. <a href={`https://youtu.be/${id}`}>Watch on YouTube</a></p>
-</section>
+</div>
 
 <style>
-  .trailer-frame { position: relative; display: block; width: 100%; aspect-ratio: 16 / 9; margin: 8px 0 14px; padding: 0; border: 0; border-radius: 22px; overflow: hidden; background: #000; cursor: pointer; }
+  .trailer-frame { position: relative; display: block; width: 100%; aspect-ratio: 16 / 9; margin: 0; padding: 0; border: 0; border-radius: 22px; overflow: hidden; background: #000; cursor: pointer; }
   .trailer-frame img, .trailer-frame :global(iframe) { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; object-fit: cover; }
   .trailer-play { position: absolute; left: 22px; bottom: 22px; display: inline-flex; align-items: center; gap: 12px; padding: 12px 22px 12px 14px; border-radius: 999px; background: var(--volt); color: var(--ink); font: 800 17px/1 Figtree, system-ui, sans-serif; box-shadow: 0 10px 30px rgba(0,0,0,.45); transition: transform .15s; }
   .trailer-play .tri { width: 34px; height: 34px; border-radius: 50%; background: var(--ink); position: relative; }
@@ -31,7 +28,6 @@ const { id, title } = Astro.props;
   .trailer-frame:hover .trailer-play, .trailer-frame:focus-visible .trailer-play { transform: scale(1.05); }
   @media (max-width: 560px) { .trailer-play { left: 12px; bottom: 12px; font-size: 15px; padding: 8px 16px 8px 8px; } .trailer-play .tri { width: 28px; height: 28px; } .trailer-play .tri::after { left: 11px; top: 8px; border-width: 6px 0 6px 9px; } }
   .trailer-frame:focus-visible { outline: 3px solid var(--volt); outline-offset: 4px; }
-  .trailer-note { font-size: 15px; color: var(--on-ink-2); }
 </style>
 
 <script>

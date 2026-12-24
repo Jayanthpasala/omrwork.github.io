@@ -1,28 +1,123 @@
 ---
 import { getEntry } from 'astro:content';
 import Base from '../layouts/Base.astro';
-import Hero from '../components/Hero.astro';
-import Sections from '../components/Sections.astro';
 import StoreButtons from '../components/StoreButtons.astro';
 import Trailer from '../components/Trailer.astro';
+import Shot from '../components/Shot.astro';
 
 const page = (await getEntry('pages', 'home'))!.data;
+const s = Object.fromEntries(page.sections.map((x) => [x.id, x]));
+
+// The run + walk plan in the app (lib/services/run_walk_journey.dart): seconds of running in each of the 10 steps.
+const steps = [30, 60, 90, 120, 180, 300, 480, 720, 1200, 1500];
+
+const people = [
+  { file: 'woman_jumping_jack_a', name: 'Jumping jack' },
+  { file: 'man_kb_swing_a', name: 'Kettlebell swing' },
+  { file: 'woman_squat_a', name: 'Squat' },
+  { file: 'man_db_shoulder_press_a', name: 'Shoulder press' },
+  { file: 'woman_forward_lunge_a', name: 'Forward lunge' },
+  { file: 'man_push_up_a', name: 'Push-up' },
+];
 ---
 <Base title="Truth" description={page.description}>
-  <Hero kicker={page.hero.kicker} title={page.hero.title} lede={page.hero.lede} stores />
-  <div class="walkway">
-    <button class="buddy b-walk" type="button" data-buddy="nimbu" data-walk data-quiet data-sound="/assets/nimbu-hi.mp3" aria-label="Nimbu, your coach. Tap to say hi"></button>
-  </div>
+  <header class="hero home">
+    <div class="wrap home-top">
+      <div class="home-words">
+        <h1>{page.hero.title}</h1>
+        <p class="lede">{page.hero.lede}</p>
+        <StoreButtons tone="dark" />
+      </div>
+      <div class="home-phones">
+        <Shot image={s.activity.image!} eager class="behind" />
+        <Shot image={s['run-walk'].image!} eager class="front" />
+      </div>
+    </div>
+    <!-- The ground Nimbu walks on is the plan: orange runs get longer, blue walks between them. -->
+    <div class="walkway">
+      <button class="buddy b-walk" type="button" data-buddy="nimbu" data-walk data-quiet data-sound="/assets/nimbu-hi.mp3" aria-label="Nimbu, your coach. Tap to say hi"></button>
+    </div>
+    <div class="ground" role="img" aria-label="The run and walk plan: runs grow from 30 seconds to 25 minutes in 10 steps">
+      {steps.map((sec, i) => (
+        <>
+          <span class="run" style={`flex-grow:${Math.round(Math.sqrt(sec) * 10)}`}>{i === 0 ? '30 sec' : i === steps.length - 1 ? '25 min' : ''}</span>
+          {i < steps.length - 1 && <span class="walk"></span>}
+        </>
+      ))}
+    </div>
+  </header>
   <script is:inline src="/assets/buddies.js" defer></script>
-  <main id="content" class="wrap sections">
-    <Trailer id="bxgcyWpobpM" title="See Truth in 20 seconds." />
-    <Sections page={page} />
-    {page.cta && (
-      <section class="block volt" id="get">
-        <h2>{page.cta.title}</h2>
-        <p>{page.cta.body}</p>
-        <StoreButtons tone="light" />
-      </section>
-    )}
+
+  <main id="content" class="wrap home-main">
+    <section class="pair" id="run-walk">
+      <div class="pair-text">
+        <h2>{s['run-walk'].title}</h2>
+        <p>{s['run-walk'].body}</p>
+        <a class="more" href={s['run-walk'].link!.href}>{s['run-walk'].link!.text}</a>
+      </div>
+      <Trailer id="bxgcyWpobpM" />
+    </section>
+
+    <section class="moves" id="workouts">
+      <div class="moves-head">
+        <h2>{s.workouts.title}</h2>
+        <p>{s.workouts.body} <a href={s.workouts.link!.href}>{s.workouts.link!.text}</a></p>
+      </div>
+      <ul class="people">
+        {people.map((p) => (
+          <li>
+            <picture>
+              <source srcset={`/assets/moves/${p.file}-still.webp`} media="(prefers-reduced-motion: reduce)" />
+              <img src={`/assets/moves/${p.file}.webp`} width="280" height="280" alt="" loading="lazy" decoding="async" />
+            </picture>
+            <span>{p.name}</span>
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <div class="tiles">
+      {['record', 'coach', 'calendar'].map((id) => (
+        <section class:list={['tile3', id]} id={id}>
+          <h2>{s[id].title}</h2>
+          <p>{s[id].body}</p>
+          <a class="more" href={s[id].link!.href}>{s[id].link!.text}</a>
+          <Shot image={s[id].image!} />
+        </section>
+      ))}
+    </div>
+
+    <section class="also" aria-label="Also in Truth">
+      {['watch', 'streak', 'progress', 'share', 'eat', 'privacy'].map((id) => (
+        <a href={s[id].link!.href} id={id}>
+          <h3>{s[id].title}</h3>
+          <p>{s[id].body}</p>
+        </a>
+      ))}
+    </section>
+
+    <section class="plans" id="plus">
+      {['free', 'plus'].map((id) => (
+        <div class={id}>
+          <h2>{s[id].title}</h2>
+          <ul>{s[id].bullets!.map((b) => <li>{b}</li>)}</ul>
+          {s[id].link && <a class="more" href={s[id].link!.href}>{s[id].link!.text}</a>}
+        </div>
+      ))}
+    </section>
+
+    <section class="home-faq" id="faq">
+      <h2>Good questions</h2>
+      <div class="faq">
+        {page.faq.map((f) => (
+          <details><summary>{f.q}</summary><p>{f.a}</p></details>
+        ))}
+      </div>
+    </section>
+
+    <section class="block volt last" id="get">
+      <h2>{page.cta!.title}</h2>
+      <StoreButtons tone="light" />
+    </section>
   </main>
 </Base>

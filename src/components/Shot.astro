@@ -1,0 +1,16 @@
+---
+// A screen from the app: src without the ending; -360.webp and -720.webp are served.
+interface Props { image: { src: string; alt: string }; eager?: boolean; class?: string }
+const { image, eager = false, class: cls } = Astro.props;
+---
+<img
+  class:list={['shot', cls]}
+  src={`${image.src}-720.webp`}
+  srcset={`${image.src}-360.webp 360w, ${image.src}-720.webp 720w`}
+  sizes="(max-width: 760px) 70vw, 300px"
+  width="360"
+  height="780"
+  alt={image.alt}
+  loading={eager ? 'eager' : 'lazy'}
+  decoding="async"
+/>

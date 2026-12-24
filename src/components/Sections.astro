@@ -1,37 +1,31 @@
 ---
 // Renders a page's sections and FAQ from its content file (src/content/pages/*.yaml).
 import type { CollectionEntry } from 'astro:content';
+import Shot from './Shot.astro';
 interface Props { page: CollectionEntry<'pages'>['data'] }
 const { page } = Astro.props;
 ---
 {page.sections.map((s) => (
-  <section class:list={['block', s.tone, { 'has-shot': s.image }]} id={s.id}>
+  <section class:list={['block', s.tone, s.image ? 'has-shot' : 'words']} id={s.id}>
     <div class="block-text">
       {s.kicker && <span class="kicker">{s.kicker}</span>}
       <h2>{s.title}</h2>
-      {s.body && s.body.split('\n\n').map((para) => <p>{para}</p>)}
-      {s.bullets && <ul class="ticks">{s.bullets.map((b) => <li>{b}</li>)}</ul>}
-      {s.link && <a class="more" href={s.link.href}>{s.link.text} →</a>}
+      {s.image && s.body && s.body.split('\n\n').map((para) => <p>{para}</p>)}
+      {s.image && s.bullets && <ul class="ticks">{s.bullets.map((b) => <li>{b}</li>)}</ul>}
+      {s.image && s.link && <a class="more" href={s.link.href}>{s.link.text}</a>}
     </div>
-    {s.image && (
-      <img
-        class="shot"
-        src={`${s.image.src}-720.webp`}
-        srcset={`${s.image.src}-360.webp 360w, ${s.image.src}-720.webp 720w`}
-        sizes="(max-width: 760px) 70vw, 300px"
-        width="360"
-        height="780"
-        alt={s.image.alt}
-        loading="lazy"
-        decoding="async"
-      />
+    {s.image ? <Shot image={s.image} /> : (
+      <div class="block-rest">
+        {s.body && s.body.split('\n\n').map((para) => <p>{para}</p>)}
+        {s.bullets && <ul class="ticks">{s.bullets.map((b) => <li>{b}</li>)}</ul>}
+        {s.link && <a class="more" href={s.link.href}>{s.link.text}</a>}
+      </div>
     )}
   </section>
 ))}
 {page.faq.length > 0 && (
-  <section class="block" id="faq">
-    <span class="kicker">FAQ</span>
-    <h2>Good questions.</h2>
+  <section class="block words" id="faq">
+    <div class="block-text"><h2>Good questions</h2></div>
     <div class="faq">
       {page.faq.map((f) => (
         <details><summary>{f.q}</summary><p>{f.a}</p></details>

@@ -8,7 +8,7 @@ const articles = (await getCollection('help', (e) => !e.data.hidden)).sort((a, b
 const groups = helpCategories.map((c) => ({ ...c, items: articles.filter((a) => a.data.category === c.id) })).filter((g) => g.items.length);
 ---
 <Base title="Help" description="Help with Truth: recording, routes, goals and streaks, sharing, food scanning, your account, Plus and your data.">
-  <Hero kicker="Help center" title="How can we help?" lede="Short answers for everything in Truth. Can't find it? Write to us." small>
+  <Hero title="How can we help?" lede="Short answers for everything in Truth. Can't find it? Write to us." small>
     <input class="help-search" id="q" type="search" placeholder="Search help, e.g. GPS, cancel Plus, new phone" aria-label="Search help">
   </Hero>
   <main id="content" class="wrap">

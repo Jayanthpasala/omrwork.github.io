@@ -29,7 +29,7 @@ Astro.response.headers.set('Vary', 'User-Agent');
     description="Someone shared a product with you from Truth, the free food scanner. See its rating, ingredients and better choices."
     noindex
   >
-    <Hero kicker="Shared from Truth" title="See it in Truth." lede={`Someone shared a product with you from Truth, the free food scanner. Barcode ${code}.`} small>
+    <Hero title="See it in Truth." lede={`Someone shared a product with you from Truth, the free food scanner. Barcode ${code}.`} small>
       <p>
         {android && <a class="chip-play" id="open" href={intent}><span class="dot"></span>Open in Truth</a>}
         {iphone && <a class="chip-play" id="open" href={site.appStoreUrl}><span class="dot"></span>Get Truth on the App Store</a>}
@@ -46,7 +46,7 @@ Astro.response.headers.set('Vary', 'User-Agent');
   </Base>
 ) : (
   <Base title="Page not found" description="This page doesn't exist." noindex>
-    <Hero kicker="404" title="Page not found." lede="This product link looks wrong. Try the home page or the help center." small>
+    <Hero title="Page not found." lede="This product link looks wrong. Try the home page or the help center." small>
       <p><a class="chip-play" href="/"><span class="dot"></span>Go home</a> &nbsp; <a class="chip-play" href="/help"><span class="dot"></span>Help center</a></p>
     </Hero>
   </Base>

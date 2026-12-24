@@ -1,145 +1,84 @@
 title: Truth
 description: "Truth is a run walk timer, GPS run tracker and running coach in one app. Run a little, walk a little and get further every week. Free run + walk intervals, runs, walks and bike rides on a map, home workouts and watch apps, for Android and iPhone."
 hero:
-  kicker: "Free for Android and iPhone"
   title: "Run a little. Walk a little."
-  lede: "Get further every week. Truth tells you when to run and when to walk, puts every run, walk and ride on a map, and coaches you at your own pace."
+  lede: "Get further every week. Truth tells you when to run and when to walk, and coaches you at your own pace."
 sections:
   - id: run-walk
-    kicker: New · Run + walk
     title: "Can't run the whole way? Nobody has to."
-    body: "Run a bit, walk a bit, run again. Your phone tells you when to run and when to walk, and buzzes too. Walking is part of the plan, not a failure."
-    bullets:
-      - "Pick your times, from 30 seconds of running to 5 minutes"
-      - "Or a 10-step plan up to 25 minutes without stopping"
-      - "You move up only when it felt good. No deadline"
-      - "See your running and walking on the map in two colours"
-      - "Free for everyone"
+    body: "Your phone says when to run and when to walk, and buzzes too. Set your own times, or follow the free plan from 30-second runs to 25 minutes without stopping. You move up when it felt good."
     image: { src: "/assets/screens/v112-runwalk", alt: "Truth's run + walk timer: a run part counting down, with pace, distance and time" }
     link: { text: "How run + walk works", href: "/help/run-walk" }
+  - id: activity
+    title: "Your activity"
+    image: { src: "/assets/screens/v112-activity", alt: "A morning walk and run in Truth: walking in blue and running in orange on the map" }
+  - id: workouts
+    title: "81 exercises, shown move by move."
+    body: "Follow along at home or in the gym. The full body series is free."
+    link: { text: "See the workouts", href: "/train#workouts" }
   - id: record
-    kicker: Record
-    title: "Every run, walk and ride, on a map."
-    body: "Tap Start and put the phone away. Truth follows your route with the screen locked, and stops the clock when you stop."
-    bullets:
-      - "Runs, walks and rides on a live map"
-      - "Mixing them? Switch with one tap"
-      - "Auto-pause at crossings and red lights"
-      - "Spoken updates, every 100 m to 5 km"
-      - "Cheers when you near or beat a personal best"
-      - "Metres climbed, splits and pace"
-      - "Free and unlimited"
-    image: { src: "/assets/screens/v19-record", alt: "Truth's recording settings: auto-pause, voice updates every 500 m and cheers" }
-    link: { text: "More about recording", href: "/move" }
-    tone: dark
+    title: "Every run, walk and ride on a map"
+    body: "Route, pace, splits and climb, as many as you like."
+    image: { src: "/assets/screens/v112-run", alt: "Recording a run in Truth: the route on a map, pace, distance and time" }
+    link: { text: "Recording", href: "/move" }
   - id: coach
-    kicker: Coach
-    title: "A coach and a plan that move with you."
-    body: "Tell the coach your goal, your days and where you are now, and get a week-by-week plan for running, walking or strength. Miss a day or have a hard week, and the plan changes with you."
-    bullets:
-      - "Plans for walking, 5K to half marathon, and strength"
-      - "Every workout on its day; move it when life happens"
-      - "Run, walk and guided strength workouts"
-      - "Workout challenges with badges"
-      - "First week free"
+    title: "A coach that moves with you"
+    body: "Miss a day or have a hard week, and the plan changes."
     image: { src: "/assets/screens/v112-coach", alt: "Truth's coach: Run my first 5K, the coach's note for today and the week's workouts" }
     link: { text: "Meet the coach", href: "/train" }
-  - id: workouts
-    kicker: New · Workouts
-    title: "81 exercises. A person shows you each one."
-    body: "A woman or a man does every move with you, from two sides, with steps and tips. Pick a workout series, press start and follow along, at home or in the gym."
-    bullets:
-      - "Full body series, free"
-      - "HIIT, legs and glutes, upper body, core and stretching"
-      - "Dumbbells at home and gym strength"
-      - "Sets, reps, weights and a rest timer"
-      - "No equipment? Start on the floor at home"
-    image: { src: "/assets/screens/v112-exercises", alt: "Truth's exercise library: moves by body part, each shown by an illustrated person" }
-    link: { text: "Workouts", href: "/train#guided" }
-    tone: dark
   - id: calendar
-    kicker: New · Calendar
-    title: "Your whole day in one calendar."
-    body: "Runs, walks, rides, workouts and meals in one place, in time order. See what's done and what's next by day, week or month, and tap + to add food, start a run or do a workout."
+    title: "Your whole day in one calendar"
+    body: "Runs, workouts and meals, done and planned."
     image: { src: "/assets/screens/v112-calendar", alt: "Truth's calendar: a morning run, breakfast, lunch and the runs planned for the week" }
-    link: { text: "Using the calendar", href: "/help/training-calendar" }
+    link: { text: "The calendar", href: "/help/training-calendar" }
   - id: watch
-    kicker: Watch
-    title: "Start from your wrist."
-    body: "Truth is on Wear OS watches and Apple Watch. Start a walk, run or ride on the watch, see your time, distance, pace and heart rate, and it's saved in Truth on your phone. Today's workout from your plan is there too."
+    title: "On your watch"
+    body: "Record from Wear OS or Apple Watch, with heart rate."
     link: { text: "Truth on your watch", href: "/help/watch-apps" }
-    tone: dark
   - id: streak
-    kicker: Streak
-    title: "Don't break the chain."
-    body: "Home shows your streak on this month's calendar: one bright band that grows every day you reach your steps goal, a flame on the newest day, and a snowflake where a streak freeze saved a busy day."
-    bullets:
-      - "Days in a row at your steps goal"
-      - "A free streak freeze every week (3 with Plus)"
-      - "Steps all day from Health Connect or Apple Health"
-    image: { src: "/assets/screens/v19-home", alt: "Truth's Home: an 11-day streak on the December calendar, steps and food" }
+    title: "Keep a streak"
+    body: "Days in a row at your steps goal, with a free freeze every week."
+    link: { text: "Challenges", href: "/challenges" }
   - id: progress
-    kicker: Progress
-    title: "See yourself get fitter."
-    body: "Set a weekly goal, times a week or kilometres, and keep a streak of weeks. Your month in numbers, distance every week and your personal records: longest, fastest 1K, 5K and 10K."
-    bullets:
-      - "Weekly goal and a streak of weeks"
-      - "Your month: distance, time, climb, days active"
-      - "Personal records, each one shareable"
-      - "A 50 km challenge every month"
-    image: { src: "/assets/screens/v19-progress", alt: "Truth's Progress: weekly goal, your December in numbers and personal records" }
+    title: "See yourself improve"
+    body: "Weekly goal, monthly numbers, and your fastest 1K, 5K and 10K."
     link: { text: "Weekly goal and streak", href: "/help/weekly-goal-and-streak" }
-    tone: dark
   - id: share
-    kicker: Share
-    title: "Share it the way you like."
-    body: "Every run, record, week and month becomes a sticker. Put it in your Instagram story, on one of your own photos, save it to your photos, copy it into a chat, or send it anywhere. Your start and end stay hidden."
-    bullets:
-      - "Instagram story sticker"
-      - "On your own photo"
-      - "Save, copy or send anywhere"
-      - "Start, end and your places hidden"
+    title: "Share a run"
+    body: "As a story sticker or on your own photo. Start and end stay hidden."
     link: { text: "Sharing your activity", href: "/help/share-your-activity" }
-  - id: plus
-    kicker: Truth Plus
-    title: "Train smarter with Plus."
-    body: "Recording, run + walk, sharing, splits, records, your weekly goal and the watch apps stay free. Plus adds the coach and the numbers that help you train, with no ads."
-    bullets:
-      - "Your coach, training calendar and every workout series"
-      - "Replay your route, start to finish"
-      - "Race predictions: 5K, 10K, half marathon"
-      - "Fitness and form over 12 weeks"
-      - "12-week pace and weight trends"
-      - "Plan a route: to a place, or a loop"
-      - "3 streak freezes a week"
-      - "No ads"
-    image: { src: "/assets/screens/v19-plus", alt: "The Truth Plus page: race predictions, fitness and form, 12-week trends and plan a route" }
-    link: { text: "See what Plus adds", href: "/plus" }
-    tone: dark
   - id: eat
-    kicker: Food, when you want it
-    title: "Scan any food. See what's really inside."
-    body: "One tap from Home: scan a barcode for a clear verdict with every ingredient explained, log meals by breakfast, lunch, snacks and dinner, describe a meal for an estimate, or cook with what you have."
+    title: "Scan your food"
+    body: "See what's inside, log meals and count calories."
     link: { text: "More about food", href: "/eat" }
-  - id: nimbu
-    kicker: Your buddy
-    title: "Meet Nimbu."
-    body: "Nimbu shows you around, cheers you on and nudges you at the right moments. Rename your buddy, and with Plus, dress them up."
-    tone: dark
   - id: privacy
-    kicker: Yours
-    title: "What you do stays yours."
-    body: "Your activities and log live on your phone first. Your account keeps a private backup only you can see, and you can delete everything any time, in the app or on this site."
-    link: { text: "Read the privacy policy", href: "/privacy.html" }
+    title: "Your data stays yours"
+    body: "Private backup, and you can delete everything any time."
+    link: { text: "Privacy policy", href: "/privacy.html" }
+  - id: free
+    title: "Free"
+    bullets:
+      - "Unlimited runs, walks and rides"
+      - "Run + walk with the 10-step plan"
+      - "Full body workouts and every exercise"
+      - "Splits, records, streak and sharing"
+      - "Watch apps"
+  - id: plus
+    title: "Plus"
+    bullets:
+      - "Your coach and plan, first week free"
+      - "Every workout series"
+      - "Route replay and planned routes"
+      - "Race predictions, fitness and form"
+      - "No ads"
+    link: { text: "What Plus adds", href: "/plus" }
 faq:
   - q: "I can't run without stopping. Is Truth for me?"
     a: "Yes. Turn on Run + walk and pick short runs, for example 30 seconds, with a walk in between. Truth tells you when to change. The free 10-step plan builds up to 25 minutes of running, and moves up only when it felt easy or OK."
   - q: "Is Truth free?"
     a: "Yes. Recording runs, walks and rides has no limit, and run + walk, the full body workouts, sharing, splits, records, the weekly goal, your streak and the watch apps are free, supported by ads. Truth Plus is optional: the coach (the first week is free), all workout series, route replay, race predictions, fitness and form, 12-week trends, planned routes, more streak freezes and no ads."
-  - q: "Is Truth on iPhone and Android?"
-    a: "Yes. Truth is on Google Play for Android and on the App Store for iPhone, with apps for Wear OS watches and Apple Watch."
-  - q: "Does Truth work on my watch?"
-    a: "Yes, on Wear OS watches (Wear OS 3 and newer) and Apple Watch. Start a walk, run or ride on the watch and it's saved in Truth on your phone. You can also add GPX or FIT files from any other watch."
+  - q: "Which phones and watches does it work on?"
+    a: "Android phones, iPhones, Wear OS watches (Wear OS 3 and newer) and Apple Watch. Runs from any other watch come in as GPX or FIT files."
   - q: "Can I bring my old runs?"
     a: "Yes. Export a GPX or FIT file from your watch or another app, then add it in Truth on Progress, under Recent activities. You can export any Truth activity as a GPX file too."
   - q: "Do I need an account?"
@@ -150,4 +89,3 @@ faq:
     a: "No. Calories, steps, predictions and scores are estimates to guide everyday choices. Always check the packaging, especially for allergies, and ask a doctor about your health."
 cta:
   title: "Take Truth on your next run."
-  body: "Free for Android and iPhone."

@@ -22,10 +22,10 @@ const pages = defineCollection({
   schema: z.object({
     title: z.string(),
     description: z.string(),
-    hero: z.object({ kicker: z.string(), title: z.string(), lede: z.string() }),
+    hero: z.object({ title: z.string(), lede: z.string() }),
     sections: z.array(section).default([]),
     faq: z.array(z.object({ q: z.string(), a: z.string() })).default([]),
-    cta: z.object({ title: z.string(), body: z.string() }).optional(),
+    cta: z.object({ title: z.string(), body: z.string().optional() }).optional(),
   }),
 });
 

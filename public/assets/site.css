@@ -63,16 +63,14 @@ html { scroll-padding-top: 96px; }
 .play-badge img { display: block; height: 83px; width: auto; margin: -14px; }
 @media (max-width: 420px) { .play-badge img { height: 71px; margin: -12px; } }
 
-footer { background: var(--ink); color: var(--paper); margin-top: clamp(56px, 8vw, 96px); padding: 56px 0 40px; font-size: 14px; }
+footer { background: var(--ink); color: var(--paper); margin-top: clamp(28px, 3.6vw, 48px); padding: 36px 0 28px; font-size: 14px; }
 footer .wrap { display: block; }
 footer .brand svg { width: 36px; height: 36px; }
 .f-top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 24px; align-items: center; }
 .f-links { display: flex; flex-wrap: wrap; gap: 12px 28px; font-size: 16px; }
 .f-links a { color: rgba(242,242,239,.72); text-decoration: none; font-weight: 600; }
 .f-links a:hover { color: var(--paper); }
-.f-big { font-size: clamp(56px, 12vw, 180px); font-weight: 900; letter-spacing: -.06em; line-height: .85; margin: 48px 0 0; color: var(--paper); }
-.f-big b { color: var(--volt); }
-.f-small { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; color: rgba(242,242,239,.66); }
+.f-small { margin-top: 24px; display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; color: rgba(242,242,239,.66); }
 .f-small a { color: rgba(242,242,239,.86); }
 .f-line, .f-tm { flex-basis: 100%; }
 
