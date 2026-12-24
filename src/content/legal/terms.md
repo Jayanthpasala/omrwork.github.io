@@ -81,4 +81,4 @@ You can stop using Truth and delete your account any time, in the app or at [/de
 - Before going to court, please contact us first so we can try to sort it out; most problems can be fixed quickly.
 - If any part of these terms can't be enforced, the rest still applies. If we don't enforce a term straight away, we can still enforce it later. These terms, the in-app exercise and coach terms and the Privacy Policy are the whole agreement between you and us about Truth.
 
-Questions: [omrwork41@gmail.com](mailto:omrwork41@gmail.com).
+Questions: [truth@freefinance.site](mailto:truth@freefinance.site).

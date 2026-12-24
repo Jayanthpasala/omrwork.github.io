@@ -9,10 +9,10 @@ sections:
     tone: volt
     title: "Write to us"
     bullets:
-      - "omrwork41@gmail.com"
+      - "truth@freefinance.site"
       - "FreeLabs Studio, operated by PASALA JAYANTH"
       - "Chennai, Tamil Nadu, India"
-    link: { text: "Write an email", href: "mailto:omrwork41@gmail.com" }
+    link: { text: "Write an email", href: "mailto:truth@freefinance.site" }
   - id: topics
     size: half
     title: "We can help with"

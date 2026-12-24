@@ -5,7 +5,7 @@ export const site = {
   studio: 'FreeLabs Studio',
   operator: 'PASALA JAYANTH',
   place: 'Chennai, India',
-  email: 'omrwork41@gmail.com',
+  email: 'truth@freefinance.site',
   playUrl: 'https://play.google.com/store/apps/details?id=com.foodscanrate.app',
   appStoreUrl: 'https://apps.apple.com/app/id6833518323',
   /** The iPhone app is on the App Store. false = App Store buttons say "Coming soon" (live since 19 Dec 2026). */
