@@ -1,13 +1,13 @@
 ---
-// The 1.10 app trailer. Shows our own poster; YouTube (privacy-enhanced mode) loads only after a tap.
+// The 1.12 app trailer. Shows our own poster; YouTube (privacy-enhanced mode) loads only after a tap.
 interface Props { id: string }
 const { id } = Astro.props;
 ---
 <div class="trailer" id="trailer">
   <button class="trailer-frame" type="button" data-yt={id} aria-label="Play the Truth trailer">
     <img
-      src="/assets/trailer/poster-1280.webp"
-      srcset="/assets/trailer/poster-640.webp 640w, /assets/trailer/poster-1280.webp 1280w"
+      src="/assets/trailer/poster-1280.webp?v=112"
+      srcset="/assets/trailer/poster-640.webp?v=112 640w, /assets/trailer/poster-1280.webp?v=112 1280w"
       sizes="(max-width: 960px) 92vw, 900px"
       width="1280"
       height="720"
