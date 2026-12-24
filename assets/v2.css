@@ -2,7 +2,7 @@
 :root {
   --ink: #0B0B0C; --glass: #1C1C20; --paper: #F2F2EF; --card: #FFFFFF;
   --volt: #D4FF3A; --muted: #5C5C58; --on-ink-2: rgba(242,242,239,.7); --link: #1F4E86;
-  --pad: clamp(20px, 5vw, 64px); --max: 1120px; --narrow: 760px; --radius: 28px;
+  --pad: clamp(18px, 3vw, 40px); --max: 1240px; --narrow: 760px; --radius: 28px;
 }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
@@ -37,16 +37,8 @@ img { max-width: 100%; height: auto; }
 .block.dark { background: var(--ink); color: var(--paper); }
 .block.dark a { color: var(--volt); }
 .block.volt { background: var(--volt); color: var(--ink); }
-.kicker { display: inline-block; font-size: 13px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin-bottom: 10px; }
-.block.dark .kicker { color: var(--volt); }
 .block h2 { font-size: clamp(28px, 3.3vw, 42px); font-weight: 900; letter-spacing: -.035em; line-height: 1.05; margin: 0 0 12px; max-width: 22ch; }
 .block p { margin: 0 0 12px; max-width: 62ch; }
-.ticks { list-style: none; padding: 0; margin: 16px 0 0; display: grid; gap: 8px 28px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
-.ticks li { position: relative; padding-left: 24px; font-weight: 600; line-height: 1.45; }
-.ticks li::before { content: ""; position: absolute; left: 0; top: .42em; width: 11px; height: 11px; border-radius: 50%; background: var(--volt); box-shadow: inset 0 0 0 3px var(--ink); }
-.block.dark .ticks li::before { box-shadow: none; }
-/* No picture: the heading on the left, the words on the right, so there is no empty half. */
-@media (min-width: 860px) { .block.words { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 40px; } .block.words h2 { margin: 0; } }
 .more { display: inline-block; margin-top: 14px; font-weight: 800; }
 
 /* FAQ */
@@ -59,8 +51,8 @@ img { max-width: 100%; height: auto; }
 .help-search { display: block; width: 100%; max-width: 560px; font: inherit; font-size: 18px; padding: 16px 20px; border-radius: 16px; border: 2px solid transparent; background: var(--glass); color: var(--paper); }
 .help-search::placeholder { color: rgba(242,242,239,.55); }
 .help-search:focus { outline: none; border-color: var(--volt); }
-.help-grid { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); padding-top: clamp(32px, 4vw, 56px); }
-.help-cat { background: var(--card); border-radius: var(--radius); padding: 26px 28px; box-shadow: 0 18px 40px -28px rgba(0,0,0,.2); }
+.help-grid { columns: 3 300px; column-gap: 14px; padding-top: clamp(28px, 3.4vw, 44px); }
+.help-cat { background: var(--card); border-radius: var(--radius); padding: 22px 26px; break-inside: avoid; margin-bottom: 14px; }
 .help-cat h2 { font-size: 22px; font-weight: 900; letter-spacing: -.02em; margin: 0 0 10px; }
 .help-cat ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
 .help-cat a { display: block; padding: 8px 0; font-weight: 600; text-decoration: none; color: var(--ink); }
@@ -70,7 +62,7 @@ img { max-width: 100%; height: auto; }
 /* Articles (help, terms) */
 .crumbs { font-size: 14px; font-weight: 600; color: var(--on-ink-2); margin-bottom: 8px; }
 .crumbs a { color: var(--on-ink-2); }
-.prose { background: var(--card); border-radius: var(--radius); padding: clamp(26px, 4vw, 56px); margin-top: clamp(32px, 4vw, 56px); box-shadow: 0 18px 40px -28px rgba(0,0,0,.2); }
+.prose { background: var(--card); border-radius: var(--radius); padding: clamp(26px, 4vw, 56px); }
 .prose h2 { font-size: clamp(24px, 2.6vw, 30px); letter-spacing: -.02em; line-height: 1.15; margin: 32px 0 10px; }
 .prose h2:first-child { margin-top: 0; }
 .prose h3 { font-size: 20px; margin: 24px 0 6px; }
@@ -80,20 +72,15 @@ img { max-width: 100%; height: auto; }
 .prose strong { font-weight: 800; }
 .prose code { background: var(--paper); padding: 1px 6px; border-radius: 6px; font-size: .92em; }
 .prose blockquote { margin: 18px 0; padding: 14px 18px; background: var(--paper); border-left: 5px solid var(--volt); border-radius: 0 14px 14px 0; }
-.related { margin-top: 18px; }
 .related h2 { font-size: 20px; margin: 0 0 8px; }
-.still { margin-top: 18px; }
 .draft { background: #FFE7A3; color: var(--ink); font-weight: 800; padding: 12px 16px; border-radius: 14px; margin-bottom: 18px; }
 
 @media (max-width: 600px) {
   .store { font-size: 16px; }
 }
 
-/* A section with a screen from the app beside the words (stacked on phones). */
-.block.has-shot { display: grid; grid-template-columns: minmax(0, 1fr) minmax(190px, 250px); gap: clamp(20px, 4vw, 48px); align-items: center; }
 .shot { width: 100%; height: auto; border-radius: 28px; box-shadow: 0 24px 48px -24px rgba(0,0,0,.35); border: 6px solid var(--ink); background: var(--paper); }
 .block.dark .shot { border-color: #2a2a2a; }
-@media (max-width: 760px) { .block.has-shot { grid-template-columns: 1fr; } .shot { max-width: 300px; justify-self: center; } }
 
 /* Nimbu walks along the bottom of the hero (assets/buddies.js), as on the 1.7 site. */
 .buddy { position: relative; display: inline-block; width: 120px; aspect-ratio: 1; padding: 0; border: 0; background: none; cursor: pointer; font: inherit; color: inherit; -webkit-tap-highlight-color: transparent; }
@@ -189,7 +176,80 @@ img { max-width: 100%; height: auto; }
   .ground .walk { flex-basis: 5px; }
 }
 
-/* A screen stands on the bottom edge of its card, so a short text leaves no empty half and phones don't scroll past it. */
-.block.has-shot { overflow: hidden; }
-.block.has-shot .shot { height: 400px; object-fit: cover; object-position: top; align-self: end; margin-bottom: calc(clamp(24px, 3vw, 40px) * -1); border-bottom: 0; border-radius: 28px 28px 0 0; box-shadow: none; }
-@media (max-width: 760px) { .block.has-shot .shot { height: 300px; max-width: 260px; } .ticks { gap: 6px; } }
+/* ---------- Every other page ---------- */
+.hero-row { display: grid; align-items: center; gap: 40px; }
+.hero.small.phones .hero-row { grid-template-columns: minmax(0, 1fr) 400px; padding-top: 28px; padding-bottom: 0; }
+.hero.phones .home-phones { height: 370px; }
+.hero.small.phones h1 { max-width: 13ch; font-size: clamp(40px, 5.6vw, 72px); }
+.hero.small.phones .hero-words { padding-bottom: 28px; }
+.hero.nimbu .hero-row { grid-template-columns: minmax(0, 1fr) auto; padding-bottom: 28px; }
+.hero-nimbu { width: 150px; }
+
+/* Tiles in rows of twelve columns; a picture takes the room the words leave, so no tile has an empty part. */
+.bento { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 14px; }
+.tile { grid-column: span 12; display: flex; flex-direction: column; gap: 16px; overflow: hidden; border-radius: var(--radius); padding: 28px; background: var(--card); }
+.tile.third { grid-column: span 4; } .tile.half { grid-column: span 6; } .tile.twothirds { grid-column: span 8; }
+.tile.dark { background: var(--ink); color: var(--paper); } .tile.volt { background: var(--volt); }
+.tile.dark a { color: var(--volt); } .tile.volt a { color: var(--ink); }
+.tile h2 { font-size: clamp(26px, 2.5vw, 34px); margin-bottom: 8px; }
+.tile.third h2 { font-size: 27px; }
+.tile .more { margin-top: 10px; }
+.tile p + p { margin-top: 10px; }
+.tile.with-shot { padding-bottom: 0; }
+.tile-shot { flex: 1 0 300px; position: relative; overflow: hidden; }
+.tile-shot .shot { position: absolute; left: 50%; top: 0; width: 270px; max-width: 100%; transform: translateX(-50%); border-bottom: 0; border-radius: 28px 28px 0 0; box-shadow: none; }
+.tile.dark .shot { border-color: #2f2f33; }
+.tile-card { display: block; width: 100%; max-width: 380px; margin: auto auto 0; }
+.tile-card.watch { width: 230px; border: 8px solid #2f2f33; border-radius: 50%; margin: auto; }
+.chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.chips li { background: var(--ink); color: var(--paper); font-weight: 700; padding: 9px 16px; border-radius: 999px; }
+.plain { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px 28px; font-weight: 600; }
+.tile.twothirds .plain { grid-template-columns: 1fr 1fr; }
+/* Wide tiles: words and picture side by side. */
+@media (min-width: 620px) {
+  .tile.half.with-shot, .tile.half.with-card { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: 24px; }
+  .tile.half.with-shot { min-height: 380px; }
+  .tile.half.with-shot { padding-bottom: 0; } .tile.half.with-shot .tile-words { padding-bottom: 28px; }
+  .tile.half.with-card { align-items: center; }
+  .tile.half.with-card .tile-words { align-self: start; } .tile.half .tile-card { margin: auto; }
+  .tile.full .tile-words { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); column-gap: 40px; align-items: start; }
+  .tile.full .tile-words h2 { margin: 0; }
+}
+.tile.full .people { margin-top: 0; }
+.home-faq .faq details { padding: 13px 18px; }
+@media (min-width: 761px) { .home-faq .faq details:last-child:nth-child(odd) { grid-column: 1 / -1; } }
+.also > div { border-top: 3px solid var(--ink); padding-top: 10px; }
+.also > div h3 { margin: 0; }
+.hero h1, .tile h2 { text-wrap: balance; }
+.block.last p { margin: 6px 0 0; }
+.still { margin-top: 14px; }
+
+/* Help articles: the article, and beside it more in the same topic. */
+.article { display: grid; gap: 14px; padding-top: clamp(28px, 3.4vw, 44px); align-items: start; }
+.article aside { display: grid; gap: 14px; }
+.article aside .block { padding: 24px 26px; } .article aside h2 { font-size: 21px; letter-spacing: -.02em; margin: 0 0 8px; }
+.article aside ul { list-style: none; margin: 0; padding: 0; } .article aside li a { display: block; padding: 6px 0; font-weight: 600; color: var(--ink); text-decoration: none; } .article aside li a:hover { text-decoration: underline; }
+@media (min-width: 960px) { .article { grid-template-columns: minmax(0, 1fr) 330px; } .article aside { position: sticky; top: 88px; } }
+
+@media (max-width: 1000px) {
+  .hero.small.phones .hero-row { grid-template-columns: minmax(0, 1fr) 280px; }
+  .tile.third, .tile.twothirds { grid-column: span 12; }
+}
+@media (max-width: 899px) { .tile.half { grid-column: span 12; } }
+@media (max-width: 760px) {
+  .hero.small.phones .hero-row { grid-template-columns: 1fr; gap: 0; }
+  .hero.small.phones .hero-words { padding-bottom: 22px; }
+  .hero.phones .home-phones { height: 260px; }
+  .hero-nimbu { width: 96px; }
+  .hero.nimbu .hero-row { gap: 12px; }
+  .tile { padding: 22px; } .tile-shot { flex-basis: 280px; }
+  .tile.twothirds .plain { grid-template-columns: 1fr; }
+}
+.article-one { padding-top: clamp(28px, 3.4vw, 44px); }
+.article .prose { padding: 30px 34px 34px; } .prose > :first-child { margin-top: 0; } .prose > :last-child { margin-bottom: 0; }
+.hero.nimbu .lede + * { margin-top: 18px; }
+@media (max-width: 760px) { .article .prose { padding: 22px; } }
+@media (min-width: 620px) and (max-width: 1000px) {
+  .tile.third.with-shot, .tile.third.with-card { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: 24px; }
+  .tile.third .tile-shot { min-height: 340px; } .tile.third .tile-card { margin: auto; }
+}
