@@ -1,0 +1,22 @@
+---
+// Six of the app's exercises, moving (still for people who switch motion off).
+const people = [
+  { file: 'woman_jumping_jack_a', name: 'Jumping jack' },
+  { file: 'man_kb_swing_a', name: 'Kettlebell swing' },
+  { file: 'woman_squat_a', name: 'Squat' },
+  { file: 'man_db_shoulder_press_a', name: 'Shoulder press' },
+  { file: 'woman_forward_lunge_a', name: 'Forward lunge' },
+  { file: 'man_push_up_a', name: 'Push-up' },
+];
+---
+<ul class="people">
+  {people.map((p) => (
+    <li>
+      <picture>
+        <source srcset={`/assets/moves/${p.file}-still.webp`} media="(prefers-reduced-motion: reduce)" />
+        <img src={`/assets/moves/${p.file}.webp`} width="280" height="280" alt="" loading="lazy" decoding="async" />
+      </picture>
+      <span>{p.name}</span>
+    </li>
+  ))}
+</ul>

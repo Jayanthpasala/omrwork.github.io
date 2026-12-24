@@ -2,31 +2,43 @@ title: Challenges
 description: "Challenges in Truth: a 50 km challenge every month, a weekly steps challenge, your steps streak with levels and streak freezes, your personal records, and workout and monthly challenges with badges. Friends and clubs are coming."
 hero:
   title: "Something to aim for, every week."
-  lede: "Truth's Challenges tab: your goals and records, in one place."
+  lede: "Your goals, your streak and your records in one place."
+  phones:
+    front: { src: "/assets/screens/v112-challenges", alt: "Challenges in Truth: 36.9 of 50 km this month, the weekly steps challenge, streak and records" }
+    behind: { src: "/assets/screens/v112-home", alt: "Home in Truth: steps, workout and food today, and a 13-day streak" }
 sections:
   - id: month
-    title: "50 km this month."
-    body: "Everyone gets the same challenge each month: 50 km of runs, walks and rides. Join it, watch the bar fill up, and share the sticker the day you make it."
+    size: third
+    title: "50 km this month"
+    body: "The same challenge for everyone. Every run and walk counts."
+    card: { src: "month", alt: "December 50 km in Truth: 36.9 of 50 km, 8 days left", w: 706, h: 280 }
   - id: week
-    title: "The weekly steps challenge."
-    body: "A steps target for the week, with the days left and how far you've come."
-    tone: dark
-  - id: streak
-    title: "Days in a row, with levels."
-    body: "Reach your steps goal every day to grow your streak and climb its levels. A streak freeze saves a missed day each week, and Plus gives you 3."
-    link: { text: "Weekly goal and streak", href: "/help/weekly-goal-and-streak" }
+    size: third
+    tone: volt
+    title: "A steps target every week"
+    body: "See how far you've come and how many days are left."
+    card: { src: "week", alt: "This week's steps challenge in Truth: 40,612 of 40,000 steps, done", w: 706, h: 276 }
   - id: records
-    title: "Your personal bests."
-    body: "Your longest run, walk and ride, and your fastest 1K, 5K and 10K. Every record has its own share sticker."
+    size: third
+    title: "Your personal bests"
+    body: "Longest run, walk and ride, and your fastest 1K, 5K and 10K."
+    card: { src: "records", alt: "Personal records in Truth: longest run 8 km, longest ride 6 km", w: 706, h: 264 }
+  - id: streak
+    size: half
     tone: dark
+    title: "Days in a row"
+    body: "Reach your steps goal to grow your streak and its level. A freeze saves one missed day a week, 3 with Plus."
+    card: { src: "streak", alt: "A 13-day steps streak on the calendar in Truth", w: 706, h: 738 }
+    link: { text: "Weekly goal and streak", href: "/help/weekly-goal-and-streak" }
   - id: workouts
+    size: half
     title: "30 days of squats? Go on."
-    body: "On the Workouts page you'll find workout challenges (a 7-day starter, 30-day squat, plank and push-up, 14-day core and 21-day mobility) and a new set of monthly challenges with badges, from 400 active minutes to 8 strength workouts."
+    body: "Workout challenges from 7 to 30 days, and new monthly ones with badges, from 400 active minutes to 8 strength workouts."
+    image: { src: "/assets/screens/v112-workout-challenges", alt: "Workout challenges in Truth: December challenges, 7-day starter, 30-day squat" }
     link: { text: "Workout challenges", href: "/help/workout-challenges" }
-    tone: dark
   - id: coming
-    kicker: Coming soon
-    title: "Better with friends."
-    body: "Next in Truth: follow friends, give kudos, join clubs with a code and climb the monthly leaderboard. You'll choose who sees each activity, and your start and end stay hidden."
+    size: full
+    title: "Coming soon: challenges with friends"
+    body: "Follow friends, join clubs with a code and climb the monthly leaderboard. You'll choose who sees each activity."
 cta:
   title: "Take on this month's challenge."

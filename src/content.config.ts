@@ -4,15 +4,23 @@ import { z } from 'astro/zod';
 
 import { helpCategories } from './data/site';
 
+const shot = z.object({ src: z.string(), alt: z.string() });
+
 const section = z.object({
   id: z.string(),
-  kicker: z.string().optional(),
   title: z.string(),
   body: z.string().optional(),
   bullets: z.array(z.string()).optional(),
   link: z.object({ text: z.string(), href: z.string() }).optional(),
   /** A screen from the app: src without the ending; -360.webp and -720.webp are served. */
-  image: z.object({ src: z.string(), alt: z.string() }).optional(),
+  image: shot.optional(),
+  /** A card cut out of an app screen: public/assets/cards/<src>.webp, w x h pixels. */
+  card: z.object({ src: z.string(), alt: z.string(), w: z.number(), h: z.number() }).optional(),
+  chips: z.array(z.string()).optional(),
+  /** Six moving exercise people. */
+  people: z.boolean().optional(),
+  /** Width in the row (Sections.astro); "line" = a short fact in the three-column list. */
+  size: z.enum(['third', 'half', 'full', 'twothirds', 'line']).default('line'),
   tone: z.enum(['light', 'dark', 'volt']).default('light'),
 });
 
@@ -22,7 +30,7 @@ const pages = defineCollection({
   schema: z.object({
     title: z.string(),
     description: z.string(),
-    hero: z.object({ title: z.string(), lede: z.string() }),
+    hero: z.object({ title: z.string(), lede: z.string(), phones: z.object({ front: shot, behind: shot }).optional() }),
     sections: z.array(section).default([]),
     faq: z.array(z.object({ q: z.string(), a: z.string() })).default([]),
     cta: z.object({ title: z.string(), body: z.string().optional() }).optional(),

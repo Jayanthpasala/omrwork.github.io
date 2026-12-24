@@ -12,7 +12,7 @@ const { Content } = await render(entry);
       <p class="lede">Last updated {entry.data.updated}</p>
     </div>
   </header>
-  <main id="content" class="wrap narrow">
+  <main id="content" class="wrap narrow article-one">
     <article class="prose">
       {entry.data.draft && <p class="draft">Draft: not in force yet. Needs the owner's review (and ideally a lawyer's) before it goes live.</p>}
       <Content />

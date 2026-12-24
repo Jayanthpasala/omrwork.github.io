@@ -3,6 +3,8 @@ import { getEntry } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import StoreButtons from '../components/StoreButtons.astro';
 import Trailer from '../components/Trailer.astro';
+import People from '../components/People.astro';
+import Phones from '../components/Phones.astro';
 import Shot from '../components/Shot.astro';
 
 const page = (await getEntry('pages', 'home'))!.data;
@@ -11,14 +13,6 @@ const s = Object.fromEntries(page.sections.map((x) => [x.id, x]));
 // The run + walk plan in the app (lib/services/run_walk_journey.dart): seconds of running in each of the 10 steps.
 const steps = [30, 60, 90, 120, 180, 300, 480, 720, 1200, 1500];
 
-const people = [
-  { file: 'woman_jumping_jack_a', name: 'Jumping jack' },
-  { file: 'man_kb_swing_a', name: 'Kettlebell swing' },
-  { file: 'woman_squat_a', name: 'Squat' },
-  { file: 'man_db_shoulder_press_a', name: 'Shoulder press' },
-  { file: 'woman_forward_lunge_a', name: 'Forward lunge' },
-  { file: 'man_push_up_a', name: 'Push-up' },
-];
 ---
 <Base title="Truth" description={page.description}>
   <header class="hero home">
@@ -28,10 +22,7 @@ const people = [
         <p class="lede">{page.hero.lede}</p>
         <StoreButtons tone="dark" />
       </div>
-      <div class="home-phones">
-        <Shot image={s.activity.image!} eager class="behind" />
-        <Shot image={s['run-walk'].image!} eager class="front" />
-      </div>
+      <Phones front={s['run-walk'].image!} behind={s.activity.image!} />
     </div>
     <!-- The ground Nimbu walks on is the plan: orange runs get longer, blue walks between them. -->
     <div class="walkway">
@@ -63,17 +54,7 @@ const people = [
         <h2>{s.workouts.title}</h2>
         <p>{s.workouts.body} <a href={s.workouts.link!.href}>{s.workouts.link!.text}</a></p>
       </div>
-      <ul class="people">
-        {people.map((p) => (
-          <li>
-            <picture>
-              <source srcset={`/assets/moves/${p.file}-still.webp`} media="(prefers-reduced-motion: reduce)" />
-              <img src={`/assets/moves/${p.file}.webp`} width="280" height="280" alt="" loading="lazy" decoding="async" />
-            </picture>
-            <span>{p.name}</span>
-          </li>
-        ))}
-      </ul>
+      <People />
     </section>
 
     <div class="tiles">

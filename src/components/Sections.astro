@@ -1,31 +1,53 @@
 ---
-// Renders a page's sections and FAQ from its content file (src/content/pages/*.yaml).
+// A page's sections from its content file (src/content/pages/*.yaml). Tiles sit in rows of twelve columns, so there is no
+// empty half: `size` third, half or full. Sections with size "line" (short facts) become a list of three columns.
 import type { CollectionEntry } from 'astro:content';
+import People from './People.astro';
 import Shot from './Shot.astro';
+type Section = CollectionEntry<'pages'>['data']['sections'][number];
 interface Props { page: CollectionEntry<'pages'>['data'] }
 const { page } = Astro.props;
+
+const groups: { lines: boolean; items: Section[] }[] = [];
+for (const s of page.sections) {
+  const lines = s.size === 'line';
+  const last = groups.at(-1);
+  if (last && last.lines === lines) last.items.push(s);
+  else groups.push({ lines, items: [s] });
+}
 ---
-{page.sections.map((s) => (
-  <section class:list={['block', s.tone, s.image ? 'has-shot' : 'words']} id={s.id}>
-    <div class="block-text">
-      {s.kicker && <span class="kicker">{s.kicker}</span>}
-      <h2>{s.title}</h2>
-      {s.image && s.body && s.body.split('\n\n').map((para) => <p>{para}</p>)}
-      {s.image && s.bullets && <ul class="ticks">{s.bullets.map((b) => <li>{b}</li>)}</ul>}
-      {s.image && s.link && <a class="more" href={s.link.href}>{s.link.text}</a>}
-    </div>
-    {s.image ? <Shot image={s.image} /> : (
-      <div class="block-rest">
-        {s.body && s.body.split('\n\n').map((para) => <p>{para}</p>)}
-        {s.bullets && <ul class="ticks">{s.bullets.map((b) => <li>{b}</li>)}</ul>}
-        {s.link && <a class="more" href={s.link.href}>{s.link.text}</a>}
-      </div>
-    )}
+{groups.map((g) => g.lines ? (
+  <section class="also">
+    {g.items.map((s) => s.link ? (
+      <a href={s.link.href} id={s.id}><h3>{s.title}</h3><p>{s.body}</p></a>
+    ) : (
+      <div id={s.id}><h3>{s.title}</h3><p>{s.body}</p></div>
+    ))}
   </section>
+) : (
+  <div class="bento">
+    {g.items.map((s) => (
+      <section class:list={['tile', s.size, s.tone, { 'with-shot': s.image, 'with-card': s.card }]} id={s.id}>
+        <div class="tile-words">
+          <h2>{s.title}</h2>
+          <div>
+            {s.body && s.body.split('\n\n').map((para) => <p>{para}</p>)}
+            {s.link && !s.bullets && <a class="more" href={s.link.href}>{s.link.text}</a>}
+          </div>
+        </div>
+        {s.chips && <ul class="chips">{s.chips.map((c) => <li>{c}</li>)}</ul>}
+        {s.bullets && <ul class="plain">{s.bullets.map((b) => <li>{b}</li>)}</ul>}
+        {s.link && s.bullets && <a class="more" href={s.link.href}>{s.link.text}</a>}
+        {s.people && <People />}
+        {s.image && <div class="tile-shot"><Shot image={s.image} /></div>}
+        {s.card && <img class:list={['tile-card', { watch: s.card.src.includes('watch') }]} src={`/assets/cards/${s.card.src}.webp`} width={s.card.w} height={s.card.h} alt={s.card.alt} loading="lazy" decoding="async" />}
+      </section>
+    ))}
+  </div>
 ))}
 {page.faq.length > 0 && (
-  <section class="block words" id="faq">
-    <div class="block-text"><h2>Good questions</h2></div>
+  <section class="home-faq" id="faq">
+    <h2>Good questions</h2>
     <div class="faq">
       {page.faq.map((f) => (
         <details><summary>{f.q}</summary><p>{f.a}</p></details>

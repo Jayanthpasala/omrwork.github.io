@@ -2,62 +2,73 @@ title: Truth Plus
 description: "Truth Plus is optional: your coach with a training plan, training calendar, all workout series and workout challenges, route replay, race predictions, fitness and form after every activity, same-route comparisons, 12-week trends, planned routes, 3 streak freezes a week, no ads, unlimited meal estimates and recipes, and buddy looks. Weekly, monthly or yearly; cancel any time in your app store."
 hero:
   title: "Train smarter with Plus."
-  lede: "Recording, run + walk, sharing, splits, records, your weekly goal and the watch apps stay free. Plus adds a coach and the numbers that help you train, removes the ads and keeps Truth independent."
+  lede: "Truth is free. Plus adds a coach and the numbers that help you train, and removes the ads."
+  phones:
+    front: { src: "/assets/screens/v112-replay", alt: "Route replay in Truth: walking in blue, running in orange, with pace and height" }
+    behind: { src: "/assets/screens/v112-coach", alt: "Truth's coach with a week-by-week plan" }
 sections:
-  - id: coach
-    title: "A coach and a plan, made for you."
-    body: "The first week of your plan is free to try. After that, the coach and the other workout series are part of Plus. The full body series stays free."
-    bullets:
-      - "Your coach: a plan for your goal and days that changes with you"
-      - "Training calendar: every workout on its day and time; drag to move"
-      - "All workout series: HIIT, legs and glutes, upper body, core, stretching, dumbbells and gym strength"
-      - "Workout challenges: 30-day squat, plank, push-up and more, with badges"
-    image: { src: "/assets/screens/v112-coach", alt: "Truth's coach with a week-by-week plan" }
-    link: { text: "Coach and workouts", href: "/train" }
   - id: training
+    size: half
     title: "Your own numbers, worked out for you."
-    bullets:
-      - "Race predictions: your 5K, 10K and half marathon times, from your runs"
-      - "Fitness and form: building fitness, fresh or tired, over 12 weeks"
-      - "12-week trends: your pace and weight, week by week"
-      - "Plan a route: to any place, or a loop of your length"
-    image: { src: "/assets/screens/v19-plus", alt: "The Truth Plus page in the app" }
+    body: "Your likely 5K, 10K and half marathon times, and how fit and how tired you are, from your own runs."
+    card: { src: "numbers", alt: "Race predictions, fitness and form, 12-week trends and route planning in Truth Plus", w: 710, h: 937 }
+  - id: coach
+    size: half
     tone: dark
+    title: "A coach, a calendar and every workout."
+    body: "A plan for your goal that changes with you, all eight workout series and every workout challenge. The first week of the coach is free."
+    image: { src: "/assets/screens/v112-calendar", alt: "Truth's calendar with the runs and workouts planned by the coach" }
+    link: { text: "Coach and workouts", href: "/train" }
   - id: every
-    title: "What each run actually did."
-    body: "Open any walk, run or ride and Plus shows what it changed: how it moved your race predictions, what it added to your fitness, and every time you've done the same route, with the fastest marked."
-    bullets:
-      - "Replay your route from start to finish, with your pace and height"
-      - "Race predictions after this run, faster or slower than before"
-      - "Fitness after this activity, and whether you're fresh or tired"
-      - "Same route: every time you did it, compared"
-  - id: also
-    title: "And a few more things."
-    bullets:
-      - "No ads, anywhere in the app"
-      - "3 streak freezes a week instead of 1"
-      - "Unlimited meal estimates (free: 3 a day)"
-      - "Unlimited recipes (free: 2 a day)"
-      - "Buddy looks: every hat, glasses, crown and colour"
-  - id: free
-    title: "What stays free."
-    bullets:
-      - "Unlimited runs, walks and rides on a map"
-      - "Run + walk, with the 10-step plan"
-      - "The full body workout series and every exercise"
-      - "The Wear OS and Apple Watch apps"
-      - "Auto-pause, voice updates and cheers"
-      - "Splits, pace, climb and your activity page"
-      - "Sharing: stories, photos, stickers"
-      - "Weekly goal, streak, records and monthly challenge"
-      - "GPX and FIT files in and out"
-      - "Scanning, food log and water"
-      - "Nimbu, your buddy"
-  - id: price
-    title: "Weekly, monthly or yearly."
-    body: "Plus is a subscription through Google Play or the App Store. The price for your country is shown in the app before you buy, and new members get their first month for less. It renews until you cancel, and you can cancel any time in your store account."
-    link: { text: "How to cancel or restore Plus", href: "/help/cancel-plus" }
+    size: half
     tone: dark
+    title: "What each run did for you."
+    body: "Open any activity to see how it changed your fitness and race times, and compare every time you did the same route."
+    card: { src: "fitness", alt: "Fitness and form over 12 weeks in Truth", w: 722, h: 552 }
+  - id: trends
+    size: half
+    tone: volt
+    title: "See yourself get faster."
+    body: "Your pace and weight over 12 weeks, and a replay of any route from start to finish with your pace and height."
+    card: { src: "pace", alt: "Running pace over the last 12 runs in Truth, getting faster", w: 722, h: 424 }
+  - id: ads
+    title: "No ads"
+    body: "Anywhere in the app."
+  - id: freezes
+    title: "3 streak freezes a week"
+    body: "Instead of 1, for the days you can't."
+  - id: routes
+    title: "Plan a route"
+    body: "To any place, or a loop of your length."
+  - id: meals
+    title: "Unlimited meal estimates"
+    body: "Free gives you 3 a day."
+  - id: recipes
+    title: "Unlimited recipes"
+    body: "Free gives you 2 a day."
+  - id: looks
+    title: "Looks for Nimbu"
+    body: "Every hat, crown, colour and pair of glasses."
+  - id: free
+    size: twothirds
+    title: "What stays free"
+    bullets:
+      - "Unlimited runs, walks and rides"
+      - "Run + walk with the 10-step plan"
+      - "Full body workouts, every exercise"
+      - "Wear OS and Apple Watch apps"
+      - "Auto-pause, voice and cheers"
+      - "Splits, climb and records"
+      - "Sharing: stories, photos, stickers"
+      - "Weekly goal, streak and challenges"
+      - "GPX and FIT files"
+      - "Food scanning, food log and water"
+  - id: price
+    size: third
+    tone: dark
+    title: "Weekly, monthly or yearly"
+    body: "You see the price for your country in the app before you buy, and new members pay less for the first month. It renews until you cancel, any time, in your store account."
+    link: { text: "Cancel or restore Plus", href: "/help/cancel-plus" }
 faq:
   - q: "Do I need Plus?"
     a: "No. Truth works fully without it. Plus is for people who want a coach and a plan, or more from their numbers, and for anyone who wants to support Truth."

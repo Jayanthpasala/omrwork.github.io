@@ -5,18 +5,19 @@ hero:
   lede: "Email is the way to reach us. Replies come within 7 days."
 sections:
   - id: details
-    title: "Contact details"
+    size: half
+    tone: volt
+    title: "Write to us"
     bullets:
-      - "Email: omrwork41@gmail.com"
-      - "Developer: FreeLabs Studio (operated by PASALA JAYANTH)"
-      - "Location: Chennai, Tamil Nadu, India"
-      - "Reply time: within 7 days"
+      - "omrwork41@gmail.com"
+      - "FreeLabs Studio, operated by PASALA JAYANTH"
+      - "Chennai, Tamil Nadu, India"
     link: { text: "Write an email", href: "mailto:omrwork41@gmail.com" }
   - id: topics
-    title: "What to write about"
+    size: half
+    title: "We can help with"
     bullets:
-      - "Help with the Truth app"
-      - "Data deletion requests"
-      - "Privacy questions"
-      - "Open Food Facts data corrections"
+      - "The Truth app"
+      - "Deleting your data, and privacy questions"
+      - "Corrections to food data"
     link: { text: "Try the help center first", href: "/help" }

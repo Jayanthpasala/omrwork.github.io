@@ -13,13 +13,12 @@ export async function getStaticPaths() {
 const { page } = Astro.props;
 ---
 <Base title={page.title} description={page.description}>
-  <Hero title={page.hero.title} lede={page.hero.lede} small />
-  <main id="content" class="wrap sections">
+  <Hero title={page.hero.title} lede={page.hero.lede} phones={page.hero.phones} nimbu={!page.hero.phones} />
+  <main id="content" class="wrap home-main">
     <Sections page={page} />
     {page.cta && (
-      <section class="block volt">
-        <h2>{page.cta.title}</h2>
-        {page.cta.body && <p>{page.cta.body}</p>}
+      <section class="block volt last">
+        <div><h2>{page.cta.title}</h2>{page.cta.body && <p>{page.cta.body}</p>}</div>
         <StoreButtons tone="light" />
       </section>
     )}

@@ -1,0 +1,11 @@
+---
+// Two app screens standing at the bottom of a page's top section.
+import Shot from './Shot.astro';
+interface Img { src: string; alt: string }
+interface Props { front: Img; behind: Img }
+const { front, behind } = Astro.props;
+---
+<div class="home-phones">
+  <Shot image={behind} eager class="behind" />
+  <Shot image={front} eager class="front" />
+</div>

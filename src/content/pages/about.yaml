@@ -5,13 +5,17 @@ hero:
   lede: "What the app is, who makes it and how it is funded."
 sections:
   - id: what
+    size: third
     title: "What Truth is"
-    body: "Truth is the everyday fitness app. It records runs, walks and rides, counts steps, keeps your streak, weekly goal and records, and makes them easy to share. Food comes along when you want it: it scans packed food using data from Open Food Facts and logs meals. Photos people add for missing products are published to Open Food Facts."
+    body: "The everyday fitness app. It records runs, walks and rides, counts steps, keeps your streak and records, and coaches you. It also scans packed food, using data from Open Food Facts, and logs meals. Photos people add for missing products are published to Open Food Facts."
   - id: who
+    size: third
+    tone: volt
     title: "Who makes it"
     body: "Truth is published under the name FreeLabs Studio, operated by PASALA JAYANTH, an individual developer based in Chennai, Tamil Nadu, India. FreeLabs Studio is not a registered company."
     link: { text: "Contact us", href: "/contact" }
   - id: funding
+    size: third
     title: "How it's funded"
     body: "Truth is free, supported by ads from Google AdMob and by people who choose Truth Plus. The privacy policy explains how ads and data work."
     link: { text: "Privacy policy", href: "/privacy.html" }

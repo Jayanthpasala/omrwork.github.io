@@ -2,67 +2,54 @@ title: Train
 description: "Train with Truth: a coach that makes you a week-by-week plan for walking, running or strength and changes it as you go, your own training calendar, 81 exercises shown by a woman or a man, workout series for home and gym, one calendar for everything, workout challenges, and watch apps for Wear OS and Apple Watch."
 hero:
   title: "A coach and a plan that move with you."
-  lede: "Tell the coach your goal, your days and where you are now. Get a plan for running, walking or strength, with every workout on your calendar and every move shown."
+  lede: "Tell the coach your goal and your days. Get a plan for running, walking or strength, with every move shown."
+  phones:
+    front: { src: "/assets/screens/v112-coach", alt: "Truth's coach: Run my first 5K, 8 weeks, today's note from the coach and the week's workouts" }
+    behind: { src: "/assets/screens/v112-exercises", alt: "The exercise library in Truth: exercises by body part, shown by a woman" }
 sections:
   - id: coach
-    title: "A plan for your goal and your days."
-    body: "Pick a goal: walk more, run your first 5K, a faster 5K, 10K or a half marathon, lose weight by moving, stay consistent, or get stronger at home or in the gym. Choose your days and how long you have, answer a few questions about where you are now, and the coach builds your weeks.\n\nThe plan moves with you. Missed days, hard weeks and good weeks change what comes next, and your coach leaves you a short note each day."
-    bullets:
-      - "Running, walking and strength plans"
-      - "2 to 6 days a week, at the times you choose"
-      - "Starter, regular or strong: it starts where you are"
-      - "Add a race date, or train without one"
-      - "A quick health check and exercise terms before you start"
-      - "The first week is free, then Truth Plus"
-    image: { src: "/assets/screens/v112-coach", alt: "Truth's coach: Run my first 5K, 8 weeks, 3 days a week, today's note from the coach and the week's workouts" }
+    size: full
+    tone: volt
+    title: "Pick a goal. Get your weeks."
+    body: "Choose your days and answer a few questions about where you are now. Miss a day or have a hard week, and the plan changes with you. The first week is free, then it's part of Plus."
+    chips: ["Walk more", "First 5K", "Faster 5K", "10K", "Half marathon", "Lose weight by moving", "Stay consistent", "Stronger at home", "Stronger in the gym"]
     link: { text: "Getting started with the coach", href: "/help/coach-and-plan" }
-  - id: calendar
-    title: "Runs, workouts and meals together."
-    body: "One calendar shows everything: the runs and workouts your coach planned, what you did and what you ate. Look at it as a schedule, a day, a week or a month. Busy on Wednesday? Open Edit your plan and drag the workout to another day or time."
-    bullets:
-      - "Schedule, day, week and month"
-      - "Tap + to log food, start a run or do a workout"
-      - "Drag a workout to another day or time"
-      - "A reminder before each workout"
-      - "Add a workout to your phone's calendar if you like"
-    image: { src: "/assets/screens/v112-calendar", alt: "Truth's calendar: a morning run, meals and the runs planned for the week" }
-    link: { text: "Using the calendar", href: "/help/training-calendar" }
-    tone: dark
   - id: guided
-    title: "Every move shown. Every set counted."
-    body: "A woman or a man, matching your profile, does each of the 81 exercises from two sides, with steps and tips. Follow along at home or in the gym and log your sets as you go. Run and walk workouts tell you exactly what to do (for example run 1 min, walk 1:30, 8 times), and you record them with Truth's tracker."
-    bullets:
-      - "81 exercises, each shown from two sides"
-      - "Slow it down to see the form"
-      - "Log sets, reps and weight; your next weight is suggested"
-      - "Rest timer, and your best for every move"
-      - "Saved as an activity when you finish"
-    image: { src: "/assets/screens/v112-move", alt: "An exercise in Truth: an illustrated man doing a squat, with side, back and slow buttons and how to do it" }
+    size: full
+    tone: dark
+    title: "81 exercises, shown move by move."
+    body: "See each one from two sides, slow it down, and log your sets as you go."
+    people: true
     link: { text: "Guided workouts", href: "/help/guided-workouts" }
   - id: workouts
-    title: "Eight series. Full body is free."
-    body: "The Workouts tab has your coach's workout for today, eight workout series, every exercise by body part, the history of your sets, and challenges if you want something to aim for."
-    bullets:
-      - "Full body, HIIT, legs and glutes, upper body, core, stretching, dumbbells and gym strength"
-      - "Workout challenges: 7-day starter, 30-day squat, plank and push-up, 14-day core, 21-day mobility"
-      - "Monthly challenges with badges: 400 minutes, walk 30 km, run 10 km in one go, 10 activities, 8 strength workouts"
-      - "Make a day easier, rest or leave a challenge any time"
+    size: third
+    title: "Eight workout series"
+    body: "Full body is free. HIIT, legs, upper body, core, stretching, dumbbells and gym come with Plus."
     image: { src: "/assets/screens/v112-series", alt: "The free full body series in Truth: four workouts from 9 to 17 minutes" }
+    link: { text: "See how workouts work", href: "/help/guided-workouts" }
+  - id: calendar
+    size: third
+    title: "One calendar"
+    body: "Runs, workouts and meals together. Busy on Wednesday? Drag the workout to another day."
+    image: { src: "/assets/screens/v112-calendar", alt: "Truth's calendar: a morning run, meals and the runs planned for the week" }
+    link: { text: "Using the calendar", href: "/help/training-calendar" }
+  - id: challenges
+    size: third
+    title: "Workout challenges"
+    body: "From a free 7-day starter to 30 days of squats, plus new monthly badges."
+    image: { src: "/assets/screens/v112-workout-challenges", alt: "Workout challenges in Truth: December challenges, 7-day starter, 30-day squat" }
     link: { text: "Workout challenges", href: "/help/workout-challenges" }
-    tone: dark
   - id: watch
-    title: "Start from your wrist."
-    body: "Truth has apps for Wear OS watches and Apple Watch. Start a walk, run or ride on the watch and see your time, distance, pace and heart rate as you go. When you finish, the activity is saved in Truth on your phone, and on Apple Watch in Apple Health too. Today's workout from your plan is on the watch."
-    bullets:
-      - "Wear OS (Wear OS 3 and newer) and Apple Watch"
-      - "Time, distance, pace and heart rate"
-      - "A tap on the wrist at every kilometre"
-      - "Saved to Truth on your phone"
-      - "The watch apps are free"
+    title: "Start from your wrist"
+    body: "Today's workout is on your Wear OS watch or Apple Watch. The watch apps are free."
     link: { text: "Truth on your watch", href: "/help/watch-apps" }
+  - id: sets
+    title: "Your next weight, suggested"
+    body: "Sets, reps, a rest timer and your best for every move."
+    link: { text: "Guided workouts", href: "/help/guided-workouts" }
   - id: safe
-    title: "General guidance, not medical advice."
-    body: "The coach's plans and notes are general fitness guidance made by software. Talk to a doctor before you start or change a plan, especially if you have a health condition, and stop if anything hurts. You exercise at your own risk."
+    title: "Guidance, not medical advice"
+    body: "Talk to a doctor before you start or change a plan, and stop if anything hurts."
     link: { text: "Read the terms", href: "/terms" }
 faq:
   - q: "Is the coach free?"

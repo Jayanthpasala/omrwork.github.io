@@ -2,38 +2,48 @@ title: Food
 description: "Food in Truth, one tap from Home: scan packed food for a clear verdict with every ingredient explained, log meals by breakfast, lunch, snacks and dinner, describe a meal for an estimate, plan meals, cook with what you have, expiry dates, diet and allergies."
 hero:
   title: "Know what you eat."
-  lede: "Food lives one tap from Home. Scan a pack, log a meal or just describe it. Truth keeps it simple and honest."
+  lede: "Scan a pack, log a meal or just describe it."
+  phones:
+    front: { src: "/assets/screens/v112-food", alt: "Food in Truth: eaten today and the food log by meal" }
+    behind: { src: "/assets/screens/v112-verdict", alt: "A clear verdict for a chocolate spread in Truth: enjoy occasionally, 56 teaspoons of sugar in the pack" }
 sections:
   - id: scan
-    title: "Scan any pack. Get a clear verdict."
-    body: "Point the camera at a barcode. Truth shows a clear verdict with sugar, oils and additives flagged, explains every ingredient in plain words, highlights allergens and suggests better choices. Compare two products side by side."
-    bullets:
-      - "A clear verdict for packed food"
-      - "Every ingredient explained"
-      - "Allergens and your diet flagged"
-      - "Better choices and compare"
+    size: third
+    tone: volt
+    title: "Scan a pack. Get a clear verdict."
+    body: "Sugar, oils and additives flagged, and every ingredient explained in plain words."
+    card: { src: "check", alt: "Truth Check: 56 teaspoons of sugar in this pack, main ingredient sugar", w: 706, h: 734 }
     link: { text: "How verdicts work", href: "/help/how-verdicts-work" }
   - id: log
+    size: third
+    tone: dark
     title: "Your day, meal by meal."
-    body: "Everything you eat goes into one log: breakfast, lunch, snacks and dinner, each with its time. Log a scan, search dishes, or describe what you ate and Truth estimates it. Water is one tap a glass."
-    bullets:
-      - "Breakfast, lunch, snacks and dinner"
-      - "Search dishes or scan a pack"
-      - "Describe a meal, get an estimate"
-      - "Water, one tap a glass"
-      - "Your calendar: every day, food and moves"
+    body: "Scan it, search it, or describe what you ate and get an estimate."
+    card: { src: "log", alt: "The food log in Truth: breakfast, lunch and a snack with calories", w: 706, h: 880 }
     link: { text: "Logging meals", href: "/help/log-meals" }
-    tone: dark
   - id: plan
-    title: "Plan your meals. Cook with what you have."
-    body: "Plan meals on a calendar for the day or the week. Type what's in your kitchen and get a recipe with steps and calories per serving, then add it to your day in one tap."
+    size: third
+    title: "Cook with what you have."
+    body: "Type what's in your kitchen and get a recipe. Add it to your day or plan it for later."
+    image: { src: "/assets/screens/v112-cook", alt: "A recipe made from what you have in Truth: one-pot tomato lentils, 410 kcal a serving" }
+  - id: diet
+    title: "Your diet and allergies"
+    body: "Set them once, and every food page tells you if it fits."
+  - id: compare
+    title: "Better choices"
+    body: "See alternatives and compare two products side by side."
   - id: dates
-    title: "Expiry dates and your diet."
-    body: "Read expiry and batch dates from the pack with the camera, and see what's expiring soon. Tell Truth your diet and allergies once, and every product warns you."
-    tone: dark
+    title: "Expiry dates"
+    body: "Read the date from the pack with the camera and see what's expiring soon."
+  - id: water
+    title: "Water"
+    body: "One tap a glass."
   - id: missing
-    title: "Missing product? Add it."
-    body: "Packed food data comes from Open Food Facts, an open database anyone can improve. If a product is missing, add it with a few photos from inside Truth, and it helps everyone."
+    title: "Missing product?"
+    body: "Add it with a few photos. It goes to Open Food Facts and helps everyone."
     link: { text: "Adding a missing product", href: "/help/add-a-missing-product" }
+  - id: guide
+    title: "Always check the pack"
+    body: "Recipes change, and shared food data can be incomplete."
 cta:
   title: "See what's really inside."

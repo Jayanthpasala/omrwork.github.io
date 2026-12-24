@@ -2,83 +2,67 @@ title: Move
 description: "Run + walk intervals, and runs, walks and rides recorded with Truth: live map, auto-pause, spoken updates from 100 m to 5 km, cheers at personal bests, metres climbed, splits, your activity page, GPX and FIT files, steps all day."
 hero:
   title: "Run, walk, ride. Truth keeps up."
-  lede: "Recording that just works: tap Start, put the phone away, and see your route, pace, splits and climb at the end."
+  lede: "Tap Start and put the phone away. Your route, pace and climb are there when you finish."
+  phones:
+    front: { src: "/assets/screens/v112-run", alt: "Recording a run in Truth: the route on a map, pace, distance and time" }
+    behind: { src: "/assets/screens/v112-movetab", alt: "Move in Truth: steps today, this week and the last runs" }
 sections:
   - id: run-walk
+    size: half
+    tone: dark
     title: "Run a little. Walk a little."
-    body: "Made for people who are starting, coming back, or can't run the whole way yet. Choose My plan for 10 steps that build up to 25 minutes of running, Guide me with your own run and walk times, or My own pace. Afterwards Truth shows how long you ran, how long you walked and your longest run."
-    bullets:
-      - "Pick your times, from 30 seconds of running to 5 minutes"
-      - "Or a 10-step plan up to 25 minutes without stopping"
-      - "You move up only when it felt good. No deadline"
-      - "See your running and walking on the map in two colours"
+    body: "Follow the free 10-step plan, from 30-second runs to 25 minutes without stopping, or pick your own times. You move up only when it felt good."
     image: { src: "/assets/screens/v112-plan", alt: "Run + walk in Truth: step 2 of 10, run 1 minute, walk 1 minute 30, 8 times" }
     link: { text: "How run + walk works", href: "/help/run-walk" }
-    tone: dark
-  - id: track
-    title: "Your route, distance and pace."
-    body: "Pick walk, run, cycle or mixed and tap Start. Truth follows your route on the map and keeps recording with the screen locked. Finish to see the whole route, time, distance, pace, metres climbed and calories."
-    bullets:
-      - "Runs, walks and rides"
-      - "Mixed: switch between them with one tap"
-      - "Keeps going with the screen locked"
-      - "Pause and resume any time"
-      - "Moving time and time with stops"
-      - "Calories from your own weight"
-      - "As many as you like, free"
-    link: { text: "Recording a run, walk or ride", href: "/help/track-a-walk" }
-  - id: settings
-    title: "Auto-pause, voice and cheers."
-    body: "Auto-pause stops the clock at a crossing or a red light and starts it again when you move. Voice updates tell you distance, time and pace as often as you like, from every 100 metres to every 5 km, and your music gets quieter while it speaks. Cheers tell you when you're close to a personal best, beat one, or go further or faster than last time."
-    bullets:
-      - "Auto-pause, on by default"
-      - "Voice updates every 100 m to 5 km"
-      - "Cheers: personal bests, yesterday, last time"
-      - "On Android the voice works with the screen locked; on iPhone, while Truth is on screen"
-    image: { src: "/assets/screens/v19-record", alt: "Recording settings in Truth" }
-    link: { text: "Recording settings", href: "/help/recording-settings" }
-    tone: dark
   - id: activity
+    size: half
     title: "Every detail, on one page."
-    body: "Each activity gets its own page: the route on a map you can open full screen, a splits table with the climb for each kilometre, an elevation chart, and the second row of numbers: metres climbed, time with stops and active calories. Name it, add a note, or delete it. With Plus, replay your route from start to finish."
-    bullets:
-      - "Splits and pace for every kilometre, free"
-      - "Elevation chart and metres climbed"
-      - "Names and notes"
-      - "Full-screen map"
-      - "Replay your route, with pace and height (Plus)"
+    body: "Splits and climb for each kilometre, a height chart and a full-screen map, free. With Plus, replay your route from start to finish."
     image: { src: "/assets/screens/v112-activity", alt: "An activity in Truth: a morning walk and run, walking in blue and running in orange on the map" }
     link: { text: "Your activity page", href: "/help/your-activity-page" }
+  - id: settings
+    size: third
+    title: "It talks while you run."
+    body: "Distance, time and pace, from every 100 m to every 5 km, and a cheer near a personal best. On iPhone the voice works while Truth is on screen."
+    card: { src: "voice", alt: "Recording settings in Truth: auto-pause, voice updates and cheers", w: 720, h: 724 }
+    link: { text: "Recording settings", href: "/help/recording-settings" }
   - id: progress
+    size: third
+    tone: volt
     title: "A goal for each week."
-    body: "Choose times a week or kilometres a week and keep a streak of weeks. Progress shows your month in numbers, distance every week, your personal records and every activity you've done."
-    image: { src: "/assets/screens/v19-progress", alt: "Progress in Truth: weekly goal, the month and personal records" }
+    body: "Choose times or kilometres a week and keep a streak of weeks. Your month and your records are always there."
+    card: { src: "weekmonth", alt: "This week and your December in Truth: 8.3 km this week, 42.9 km this month", w: 706, h: 793 }
     link: { text: "Weekly goal and streak", href: "/help/weekly-goal-and-streak" }
   - id: watch
+    size: third
+    tone: dark
     title: "Leave the phone, take the watch."
-    body: "With Truth on a Wear OS watch or Apple Watch, start a walk, run or ride from your wrist and see time, distance, pace and heart rate. A tap on the wrist marks every kilometre, and the activity is saved in Truth on your phone when you finish."
+    body: "Start on a Wear OS watch or Apple Watch. The activity is saved on your phone when you finish."
+    card: { src: "watch", alt: "Truth on a Wear OS watch: a run with time, distance, pace and heart rate", w: 454, h: 454 }
     link: { text: "Truth on your watch", href: "/help/watch-apps" }
-  - id: files
-    title: "Bring your runs with you."
-    body: "Add a GPX or FIT file from your watch or another app and it shows up with its route, splits and climb, in date order. The same activity is never added twice. Export any Truth activity as a GPX file too."
-    link: { text: "Adding and exporting files", href: "/help/activity-files" }
-    tone: dark
-  - id: steps
-    title: "Steps, all day."
-    body: "Truth counts your steps all day from Health Connect on Android or Apple Health on iPhone, including steps from a watch that syncs there. Reach your goal every day to grow your streak."
-    link: { text: "Steps not counting?", href: "/help/steps-not-counting" }
+  - id: track
+    title: "Walk, run, ride or mixed"
+    body: "Switch between them with one tap. Truth keeps recording with the screen locked."
+    link: { text: "Recording", href: "/help/track-a-walk" }
+  - id: autopause
+    title: "Auto-pause"
+    body: "The clock stops at a red light and starts again when you move."
+    link: { text: "Recording settings", href: "/help/recording-settings" }
   - id: routes
-    title: "Plan where you go."
-    body: "Before you start, plan a route to a place, or a loop of about the distance you usually do. Truth draws it on the map with numbered turns, and you follow it as you go. You can also do one of your own routes again."
-    bullets:
-      - "To a place: search and go"
-      - "A loop of about your usual distance"
-      - "Your routes again"
+    title: "Plan where you go"
+    body: "To a place, or a loop of about your usual distance. Part of Plus."
     link: { text: "Planning a route", href: "/help/plan-a-route" }
-    tone: dark
+  - id: files
+    title: "Bring your old runs"
+    body: "Add GPX and FIT files from your watch or another app, or export yours."
+    link: { text: "Adding and exporting files", href: "/help/activity-files" }
+  - id: steps
+    title: "Steps, all day"
+    body: "Counted from Health Connect or Apple Health, watch steps included."
+    link: { text: "Steps not counting?", href: "/help/steps-not-counting" }
   - id: privacy
-    title: "Your home stays hidden."
-    body: "When you share, the start and end of your route are hidden, 200 metres by default, and so are the places you choose. Your routes stay private unless you share them yourself."
+    title: "Your home stays hidden"
+    body: "The first and last 200 m of your route are cut when you share."
     link: { text: "Route privacy", href: "/help/route-privacy" }
 faq:
   - q: "Does recording drain the battery?"

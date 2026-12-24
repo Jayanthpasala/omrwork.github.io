@@ -1,13 +1,19 @@
 ---
-import StoreButtons from './StoreButtons.astro';
-interface Props { title: string; lede: string; small?: boolean; stores?: boolean }
-const { title, lede, small = false, stores = false } = Astro.props;
+// The top of every page but Home: words left; on the right two app screens, or Nimbu.
+import Phones from './Phones.astro';
+interface Img { src: string; alt: string }
+interface Props { title: string; lede: string; phones?: { front: Img; behind: Img }; nimbu?: boolean }
+const { title, lede, phones, nimbu = false } = Astro.props;
 ---
-<header class:list={['hero', { small }]}>
-  <div class="wrap">
-    <h1>{title}</h1>
-    <p class="lede">{lede}</p>
-    {stores && <StoreButtons tone="dark" />}
-    <slot />
+<header class:list={['hero small', { phones, nimbu }]}>
+  <div class="wrap hero-row">
+    <div class="hero-words">
+      <h1>{title}</h1>
+      <p class="lede">{lede}</p>
+      <slot />
+    </div>
+    {phones && <Phones {...phones} />}
+    {nimbu && <button class="buddy hero-nimbu" type="button" data-buddy="nimbu" data-quiet data-sound="/assets/nimbu-hi.mp3" aria-label="Nimbu, your coach. Tap to say hi"></button>}
   </div>
 </header>
+{nimbu && <script is:inline src="/assets/buddies.js" defer></script>}
