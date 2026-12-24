@@ -189,8 +189,7 @@ img { max-width: 100%; height: auto; }
   .ground .walk { flex-basis: 5px; }
 }
 
-/* Beside text, a screen stands on the bottom edge of its card, so a short text leaves no empty half. */
-@media (min-width: 861px) {
-  .block.has-shot { overflow: hidden; }
-  .block.has-shot .shot { height: 400px; object-fit: cover; object-position: top; align-self: end; margin-bottom: calc(clamp(24px, 3vw, 40px) * -1); border-bottom: 0; border-radius: 28px 28px 0 0; box-shadow: none; }
-}
+/* A screen stands on the bottom edge of its card, so a short text leaves no empty half and phones don't scroll past it. */
+.block.has-shot { overflow: hidden; }
+.block.has-shot .shot { height: 400px; object-fit: cover; object-position: top; align-self: end; margin-bottom: calc(clamp(24px, 3vw, 40px) * -1); border-bottom: 0; border-radius: 28px 28px 0 0; box-shadow: none; }
+@media (max-width: 760px) { .block.has-shot .shot { height: 300px; max-width: 260px; } .ticks { gap: 6px; } }
